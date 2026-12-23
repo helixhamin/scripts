@@ -1,0 +1,11 @@
+alt:
+1-/console exec Macros/MNK/SJMNKOAbilities.txt
+2-/console exec Macros/MNK/SJMNKDAbilities.txt
+3-
+4-
+5-
+6-
+7-
+8-
+9-
+0-

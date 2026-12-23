@@ -9,4 +9,4 @@ bind !7 exec Spells/EnhancingMagic/Spikes/BlazeSpikes.txt
 bind !8 exec Spells/EnhancingMagic/Spikes/IceSpikes.txt
 bind !9 exec Spells/EnhancingMagic/Spikes/ShockSpikes.txt
 bind !0 exec Spells/ElementalMagic/SingleTarget/Meteor.txt
-bind ^- exec Macros/BLM/SJAbilitiesMap.txt
+bind !- exec Macros/BLM/SJAbilitiesMap.txt

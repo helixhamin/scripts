@@ -1,0 +1,11 @@
+alt:
+1-/console exec Macros/NIN/SJNINAbilities.txt
+2-
+3-/console exec Macros/NIN/SJEnhancing.txt
+4-/console exec Macros/NIN/SJEnfeebling.txt
+5-/console exec Macros/NIN/SJElementalIchi.txt
+6-
+7-
+8-
+9-
+0-/console exec Macros/NIN/SJKatana.txt

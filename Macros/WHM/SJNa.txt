@@ -1,0 +1,12 @@
+unbind !`
+bind !1 exec Spells/HealingMagic/StatusRecovery/PT/Poisona.txt
+bind !2 exec Spells/HealingMagic/StatusRecovery/PT/Paralyna.txt
+bind !3 exec Spells/HealingMagic/StatusRecovery/PT/Blindna.txt
+bind !4 exec Spells/HealingMagic/StatusRecovery/PT/Silena.txt
+bind !5 exec Spells/HealingMagic/StatusRecovery/PT/Cursna.txt
+bind !6 exec Spells/HealingMagic/StatusRecovery/PT/Viruna.txt
+bind !7 exec Spells/HealingMagic/StatusRecovery/PT/Stona.txt
+bind !8 exec Spells/HealingMagic/StatusRecovery/PT/Esuna.txt
+bind !9 exec Spells/EnhancingMagic/Recovery/PT/Erase.txt
+bind !0 exec Spells/HealingMagic/StatusRecovery/PT/Sacrifice.txt
+bind !- exec Macros/WHM/NaMap.txt
