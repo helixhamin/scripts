@@ -1,2 +1,2 @@
 input /echo Fenrir delivers an attack that paralyzes target
-input /pet "Crescent Fang" <t>
+input /pet "Crescent Fang" <st>

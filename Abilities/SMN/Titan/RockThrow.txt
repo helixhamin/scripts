@@ -1,2 +1,2 @@
 input /echo Delivers a ranged attack that slows target
-input /pet "Rock Throw" <t>
+input /pet "Rock Throw" <st>

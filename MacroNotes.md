@@ -1,11 +1,11 @@
 # Client macro changes
 
-These instructions compare the new scripts with commit `7b9f490`. There are **nine jobs with moved or replaced page commands**. No primary abilities page moved. Job books are unchanged.
+These instructions compare the new scripts with commit `7b9f490`. There are **ten jobs with moved or replaced page commands**. No primary abilities page moved. Job books are unchanged.
 
 ## Update the client
 
 1. Install the updated scripts first. In the main job's book, update the **Ctrl** row. Update **Alt** wherever you use that job as a subjob, including copies in other books. Only edit rows you actually use.
-2. In the tables below, each command goes in a separate FFXI macro. Copy the whole command, including `/console exec`. The number is the client slot. **Clear** means remove the old script command if present. Keep any personal commands.
+2. In the tables below, each command goes in a separate FFXI macro. Copy the whole command, including `/console`. The number is the client slot. **Clear** means remove the old script command if present. Keep any personal commands.
 3. Slot **2** is reserved on both rows. The old `SUB.txt` was an unconfigured placeholder. If you entered it, clear it on Ctrl+2, or Ctrl+3 on MNK, RNG, SAM and THF. The new slot 3 commands below replace it on those four jobs. A working custom SUB setup can remain in reserved slot 2.
 4. Leave old directory-only and “insert weapon” placeholders empty. Existing personal weapon selections can stay where they do not conflict. For RDM slot 5, use just the EnSpikes command, without the old parenthetical comment. Backtick now toggles the two tiers.
 5. Reopen the changed page in game to load the new bindings. Press the same modifier with **minus** to display its current keys. Use `//listbinds` to inspect active Windower bindings.
@@ -74,6 +74,20 @@ These instructions compare the new scripts with commit `7b9f490`. There are **ni
 | 5 | `/console exec Macros/NIN/Enfeebling.txt` | `/console exec Macros/NIN/SJEnfeebling.txt` |
 | 6 | `/console exec Macros/NIN/ElementalIchi.txt` | `/console exec Macros/NIN/SJElementalIchi.txt` |
 
+#### SMN · Book 15
+
+Install the SMNMacros addon and updated SMN action scripts together. Load it with `//lua load smnmacros`. Use the same commands in the main or subjob row. The addon chooses Ctrl or Alt from your job. If you already applied the earlier nine jobs’ changes, only this section is new.
+
+| Slot | Main job (Ctrl) | Subjob (Alt) |
+|---|---|---|
+| 4 | `/console smnmacros avatars` | `/console smnmacros avatars` |
+| 5 | `/console smnmacros rage` | `/console smnmacros rage` |
+| 6 | `/console smnmacros ward` | `/console smnmacros ward` |
+| 7 | `/console smnmacros pet` | `/console smnmacros pet` |
+| 8 | **Clear** | **Clear** |
+
+Use Ctrl+= or Alt+= between pages as usual. Minus shows the loaded keys. On the avatars page, 1–6 follow element order, 7 is Carbuncle, 8 Fenrir, 9 Diabolos, 0 Cait Sith and backtick Siren. Select Rage or Ward after summoning. The addon never reloads a cleared page on its own.
+
 #### RUN · Book 22
 
 | Slot | Main job (Ctrl) | Subjob (Alt) |
@@ -83,7 +97,7 @@ These instructions compare the new scripts with commit `7b9f490`. There are **ni
 
 ### No other page moves
 
-WAR, BLM (including Multi), RDM, BST, BRD, DRG, SMN, COR, PUP, DNC, SCH and GEO keep their existing functional page commands. BLU is unchanged, including its legacy placeholders. The updated `MacroMap.txt` and `SJMacroMap.txt` files are the complete templates for each job.
+WAR, BLM (including Multi), RDM, BST, BRD, DRG, COR, PUP, DNC, SCH and GEO keep their existing functional page commands. BLU is unchanged, including its legacy placeholders. The updated `MacroMap.txt` and `SJMacroMap.txt` files are the complete templates for each job.
 
 ## Keys after opening a page
 
@@ -109,7 +123,7 @@ Eight SP abilities formerly copied to Alt are now main-only. BLM Subtle Sorcery,
 
 ## Book index
 
-Main page filenames without `.txt`. A dash is an open slot. Use the job's SJMacroMap for actual Alt commands and omissions.
+Main page filenames without `.txt`, or addon commands for SMN slots 4–7. A dash is an open slot. Use the job's SJMacroMap for actual Alt commands and omissions.
 
 | Book | Job | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -127,7 +141,7 @@ Main page filenames without `.txt`. A dash is an open slot. Use the job's SJMacr
 | 12 | SAM | SAMOAbilities | — | SAMDAbilities | — | — | — | — | — | — | — |
 | 13 | NIN | NINAbilities | — | — | Enhancing | Enfeebling | ElementalIchi | — | — | — | Katana |
 | 14 | DRG | DRGAbilities | — | Jumps | Wyvern | — | — | — | — | — | — |
-| 15 | SMN | SMNAbilities | — | Elemental | Carbuncle | Fenrir | Diabolos | CaitSith | ElementalAvatars | — | — |
+| 15 | SMN | SMNAbilities | — | Elemental | avatars | rage | ward | pet | — | — | — |
 | 16 | BLU | BLUAbilities | — | — | — | — | — | — | — | — | — |
 | 17 | COR | CORAbilities | — | Quickdraw | MageRolls | MeleeRolls | OtherRolls | — | — | Marksmanship | Dagger |
 | 18 | PUP | PUPAbilities | — | PetCommands | PetManeuvers | — | — | — | — | — | — |

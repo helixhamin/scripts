@@ -1,2 +1,2 @@
 input /echo Shiva deals ice damage to target
-input /pet "Heavenly Strike" <t>
+input /pet "Heavenly Strike" <st>

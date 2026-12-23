@@ -1,2 +1,2 @@
 input /echo Deals water elemental damage to enemies within area of effect
-input /pet "Tidal Wave" <t>
+input /pet "Tidal Wave" <st>

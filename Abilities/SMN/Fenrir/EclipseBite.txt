@@ -1,2 +1,2 @@
 input /echo Fenrir delivers a three-hit attack on target
-input /pet "Eclipse Bite" <t>
+input /pet "Eclipse Bite" <st>

@@ -1,2 +1,2 @@
 input /echo Garuda deals wind damage
-input /pet "Wind Blade" <t>
+input /pet "Wind Blade" <st>

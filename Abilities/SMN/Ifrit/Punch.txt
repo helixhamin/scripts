@@ -1,2 +1,2 @@
 input /echo Ifrit delivers a single-hit attack on target
-input /pet "Punch" <t>
+input /pet "Punch" <st>

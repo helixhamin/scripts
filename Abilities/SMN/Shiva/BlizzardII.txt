@@ -1,2 +1,2 @@
 input /echo Shiva deals ice elemental damage to target
-input /pet "Blizzard II" <t>
+input /pet "Blizzard II" <st>

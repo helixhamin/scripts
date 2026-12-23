@@ -1,2 +1,2 @@
 input /echo Delivers a threefold attack that stuns target
-input /pet "Volt Strike" <t>
+input /pet "Volt Strike" <st>

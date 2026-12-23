@@ -1,2 +1,2 @@
 input /echo Shiva inflicts evasion down on enemies within area of effect
-input /pet "Diamond Storm" <t>
+input /pet "Diamond Storm" <st>

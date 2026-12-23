@@ -1,2 +1,2 @@
 input /echo Ramuh deals lightning damage to target
-input /pet "Thunderstorm" <t>
+input /pet "Thunderstorm" <st>

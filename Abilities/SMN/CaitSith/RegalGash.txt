@@ -1,2 +1,2 @@
 input /echo Delivers a threefold attack
-input /pet "Regal Gash" <t>
+input /pet "Regal Gash" <st>

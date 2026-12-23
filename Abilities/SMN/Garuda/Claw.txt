@@ -1,2 +1,2 @@
 input /echo Deals physical damage
-input /pet "Claw" <t>
+input /pet "Claw" <st>

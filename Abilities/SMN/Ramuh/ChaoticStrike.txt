@@ -1,2 +1,2 @@
 input /echo Ramuh delivers a three-hit attack that also stuns target
-input /pet "Chaotic Strike" <t>
+input /pet "Chaotic Strike" <st>

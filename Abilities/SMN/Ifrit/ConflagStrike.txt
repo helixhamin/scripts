@@ -1,2 +1,2 @@
 input /echo Deals fire elemental damage. Additional effect: Burn
-input /pet "Conflag Strike" <t>
+input /pet "Conflag Strike" <st>

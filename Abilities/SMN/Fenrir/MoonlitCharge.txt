@@ -1,2 +1,2 @@
 input /echo Fenrir delivers an attack that blinds target
-input /pet "Moonlit Charge" <t>
+input /pet "Moonlit Charge" <st>

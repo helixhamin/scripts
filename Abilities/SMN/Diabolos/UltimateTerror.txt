@@ -1,2 +1,2 @@
 input /echo Decreases attributes of enemies within area of effect
-input /pet "Ultimate Terror" <t>
+input /pet "Ultimate Terror" <st>

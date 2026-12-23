@@ -1,2 +1,2 @@
 input /echo Ifrit deals fire elemental damage to target
-input /pet "Meteor Strike" <t>
+input /pet "Meteor Strike" <st>

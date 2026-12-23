@@ -1,2 +1,2 @@
 input /echo Leviathan delivers a single-hit attack on target
-input /pet "Spinning Dive" <t>
+input /pet "Spinning Dive" <st>

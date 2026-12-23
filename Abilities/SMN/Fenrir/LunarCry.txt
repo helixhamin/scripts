@@ -1,2 +1,2 @@
 input /echo Fenrir inflicts accuracy down and evasion down on target
-input /pet "Lunar Cry" <t>
+input /pet "Lunar Cry" <st>

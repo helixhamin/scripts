@@ -1,2 +1,2 @@
 input /echo Shiva delivers a two-hit attack on target
-input /pet "Double Slap" <t>
+input /pet "Double Slap" <st>

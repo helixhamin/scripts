@@ -1,2 +1,2 @@
 input /echo Titan delivers an earth-shattering attack that roots its target in place
-input /pet "Mountain Buster" <t>
+input /pet "Mountain Buster" <st>

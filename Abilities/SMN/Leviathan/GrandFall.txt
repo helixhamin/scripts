@@ -1,2 +1,2 @@
 input /echo Leviathan deals water elemental damage to target
-input /pet "Grand Fall" <t>
+input /pet "Grand Fall" <st>

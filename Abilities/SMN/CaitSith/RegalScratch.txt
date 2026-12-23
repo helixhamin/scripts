@@ -1,2 +1,2 @@
 input /echo Three-hit attack
-input /pet "Regal Scratch" <t>
+input /pet "Regal Scratch" <st>

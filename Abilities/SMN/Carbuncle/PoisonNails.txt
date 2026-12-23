@@ -1,2 +1,2 @@
 input /echo Poisons target
-input /pet "Poison Nails" <t>
+input /pet "Poison Nails" <st>
