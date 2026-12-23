@@ -1,0 +1,9 @@
+input /echo Alt+` = Open StoneraWatera
+input /echo Alt+1 = Stone
+input /echo Alt+2 = Stone II
+input /echo Alt+3 = Stone III
+input /echo Alt+4 = Stone IV
+input /echo Alt+6 = Water
+input /echo Alt+7 = Water II
+input /echo Alt+8 = Water III
+input /echo Alt+9 = Water IV

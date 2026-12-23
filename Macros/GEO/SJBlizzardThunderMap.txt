@@ -1,0 +1,9 @@
+input /echo Alt+` = Open BlizzaraThundara
+input /echo Alt+1 = Blizzard
+input /echo Alt+2 = Blizzard II
+input /echo Alt+3 = Blizzard III
+input /echo Alt+4 = Blizzard IV
+input /echo Alt+6 = Thunder
+input /echo Alt+7 = Thunder II
+input /echo Alt+8 = Thunder III
+input /echo Alt+9 = Thunder IV

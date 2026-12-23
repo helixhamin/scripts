@@ -1,0 +1,11 @@
+input /echo Ctrl+` = Open AeraFira
+input /echo Ctrl+1 = Aero
+input /echo Ctrl+2 = Aero II
+input /echo Ctrl+3 = Aero III
+input /echo Ctrl+4 = Aero IV
+input /echo Ctrl+5 = Aero V
+input /echo Ctrl+6 = Fire
+input /echo Ctrl+7 = Fire II
+input /echo Ctrl+8 = Fire III
+input /echo Ctrl+9 = Fire IV
+input /echo Ctrl+0 = Fire V

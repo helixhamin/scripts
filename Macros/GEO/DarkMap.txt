@@ -1,0 +1,6 @@
+input /echo Ctrl+1 = Drain
+input /echo Ctrl+2 = Aspir
+input /echo Ctrl+3 = Aspir II
+input /echo Ctrl+4 = Aspir III
+input /echo Ctrl+5 = Sleep
+input /echo Ctrl+6 = Sleep II

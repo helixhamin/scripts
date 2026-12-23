@@ -1,0 +1,11 @@
+input /echo Ctrl+` = Open BlizzaraThundara
+input /echo Ctrl+1 = Blizzard
+input /echo Ctrl+2 = Blizzard II
+input /echo Ctrl+3 = Blizzard III
+input /echo Ctrl+4 = Blizzard IV
+input /echo Ctrl+5 = Blizzard V
+input /echo Ctrl+6 = Thunder
+input /echo Ctrl+7 = Thunder II
+input /echo Ctrl+8 = Thunder III
+input /echo Ctrl+9 = Thunder IV
+input /echo Ctrl+0 = Thunder V

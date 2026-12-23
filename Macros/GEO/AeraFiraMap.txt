@@ -1,0 +1,7 @@
+input /echo Ctrl+` = Open AeroFire
+input /echo Ctrl+1 = Aera
+input /echo Ctrl+2 = Aera II
+input /echo Ctrl+3 = Aera III
+input /echo Ctrl+6 = Fira
+input /echo Ctrl+7 = Fira II
+input /echo Ctrl+8 = Fira III

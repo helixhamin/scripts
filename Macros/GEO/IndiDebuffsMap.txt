@@ -1,0 +1,11 @@
+input /echo Ctrl+` = Open GeoDebuffs
+input /echo Ctrl+1 = Indi-Frailty
+input /echo Ctrl+2 = Indi-Torpor
+input /echo Ctrl+3 = Indi-Malaise
+input /echo Ctrl+4 = Indi-Languor
+input /echo Ctrl+5 = Indi-Wilt
+input /echo Ctrl+6 = Indi-Slip
+input /echo Ctrl+7 = Indi-Fade
+input /echo Ctrl+8 = Indi-Vex
+input /echo Ctrl+9 = Indi-Slow
+input /echo Ctrl+0 = Indi-Paralysis

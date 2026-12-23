@@ -1,0 +1,7 @@
+input /echo Ctrl+1 = Aquaveil
+input /echo Ctrl+2 = Blink
+input /echo Ctrl+3 = Stoneskin
+input /echo Ctrl+4 = Phalanx
+input /echo Ctrl+5 = Temper
+input /echo Ctrl+6 = Crusade
+input /echo Ctrl+7 = Foil

@@ -1,0 +1,11 @@
+ctrl:
+1-/console exec Macros/GEO/GEOAbilities.txt
+2-
+3-/console exec Macros/GEO/IndiSupport.txt
+4-/console exec Macros/GEO/IndiDebuffs.txt
+5-/console exec Macros/GEO/IndiStats.txt
+6-/console exec Macros/GEO/StoneWater.txt
+7-/console exec Macros/GEO/AeroFire.txt
+8-/console exec Macros/GEO/BlizzardThunder.txt
+9-/console exec Macros/GEO/Dark.txt
+0-/console exec Macros/GEO/Luopan.txt

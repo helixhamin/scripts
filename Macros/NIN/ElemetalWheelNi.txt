@@ -1,31 +1,13 @@
 input /nin "Hyoton: Ni" <t>
-wait 3
-send Delaide exec Spells/ElementalMagic/SingleTarget/Fire/Fire.txt
-send Weijun exec Spells/ElementalMagic/SingleTarget/Fire/Fire.txt
-wait 3
+wait 6
 input /nin "Katon: Ni" <t>
-wait 3
-send Delaide exec Spells/ElementalMagic/SingleTarget/Water/WaterII.txt
-send Weijun exec Spells/ElementalMagic/SingleTarget/Water/Water.txt
-wait 3
+wait 6
 input /nin "Suiton: Ni" <t>
-wait 3
-send Delaide exec Spells/ElementalMagic/SingleTarget/Lightning/Thunder.txt
-send Weijun exec Spells/ElementalMagic/SingleTarget/Lightning/Thunder.txt
-wait 3
+wait 6
 input /nin "Raiton: Ni" <t>
-wait 3
-send Delaide exec Spells/ElementalMagic/SingleTarget/Earth/StoneII.txt
-send Weijun exec Spells/ElementalMagic/SingleTarget/Earth/Stone.txt
-wait 3
+wait 6
 input /nin "Doton: Ni" <t>
-wait 3
-send Delaide exec Spells/ElementalMagic/SingleTarget/Wind/AeroII.txt
-send Weijun exec Spells/ElementalMagic/SingleTarget/Wind/Aero.txt
-wait 3
+wait 6
 input /nin "Huton: Ni" <t>
-wait 3
-send Delaide exec Spells/ElementalMagic/SingleTarget/Ice/Blizzard.txt
-send Weijun exec Spells/ElementalMagic/SingleTarget/Ice/Blizzard.txt
-wait 3
+wait 6
 input /echo Elemental wheel ready again

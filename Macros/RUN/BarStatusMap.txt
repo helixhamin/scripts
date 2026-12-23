@@ -1,0 +1,9 @@
+input /echo Ctrl+` = Open BarElemental
+input /echo Ctrl+1 = Barsleep
+input /echo Ctrl+2 = Barpoison
+input /echo Ctrl+3 = Barparalyze
+input /echo Ctrl+4 = Barblind
+input /echo Ctrl+5 = Barsilence
+input /echo Ctrl+6 = Barvirus
+input /echo Ctrl+7 = Barpetrify
+input /echo Ctrl+8 = Baramnesia

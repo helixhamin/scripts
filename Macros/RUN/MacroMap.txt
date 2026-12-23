@@ -1,0 +1,11 @@
+ctrl:
+1-/console exec Macros/RUN/RUNAbilities.txt
+2-
+3-/console exec Macros/RUN/Runes.txt
+4-/console exec Macros/RUN/Effusions.txt
+5-/console exec Macros/RUN/Enhance.txt
+6-/console exec Macros/RUN/BarElemental.txt
+7-/console exec Macros/RUN/BarStatus.txt
+8-/console exec Macros/RUN/Recovery.txt
+9-/console exec Macros/RUN/Defense.txt
+0-/console exec Macros/RUN/Spikes.txt

@@ -1,0 +1,10 @@
+input /echo Alt+1 = Indi-STR
+input /echo Alt+2 = Indi-DEX
+input /echo Alt+3 = Indi-VIT
+input /echo Alt+4 = Indi-AGI
+input /echo Alt+5 = Indi-INT
+input /echo Alt+6 = Indi-MND
+input /echo Alt+7 = Indi-CHR
+input /echo Alt+8 = Indi-Regen
+input /echo Alt+9 = Indi-Poison
+input /echo Alt+0 = Indi-Gravity

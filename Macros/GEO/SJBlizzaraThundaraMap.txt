@@ -1,0 +1,5 @@
+input /echo Alt+` = Open BlizzardThunder
+input /echo Alt+1 = Blizzara
+input /echo Alt+2 = Blizzara II
+input /echo Alt+6 = Thundara
+input /echo Alt+7 = Thundara II

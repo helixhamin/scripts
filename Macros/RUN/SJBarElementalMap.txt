@@ -1,0 +1,7 @@
+input /echo Alt+` = Open BarStatus
+input /echo Alt+1 = Barstone
+input /echo Alt+2 = Barwater
+input /echo Alt+3 = Baraero
+input /echo Alt+4 = Barfire
+input /echo Alt+5 = Barblizzard
+input /echo Alt+6 = Barthunder

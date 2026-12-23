@@ -1,4 +1,1 @@
 exec Spells/ElementalMagic/AOE/Wind/Aeroja.txt
-send Delaide exec Spells/ElementalMagic/AOE/Wind/Aeroja.txt
-Send Weijun exec Spells/ElementalMagic/AOE/Wind/Aeroja.txt
-Send Yuehan exec Spells/ElementalMagic/AOE/Wind/Aeroja.txt

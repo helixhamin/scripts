@@ -1,0 +1,7 @@
+input /echo Ctrl+` = Open StoneWater
+input /echo Ctrl+1 = Stonera
+input /echo Ctrl+2 = Stonera II
+input /echo Ctrl+3 = Stonera III
+input /echo Ctrl+6 = Watera
+input /echo Ctrl+7 = Watera II
+input /echo Ctrl+8 = Watera III

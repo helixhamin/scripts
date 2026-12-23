@@ -1,0 +1,9 @@
+input /echo Ctrl+1 = Protect
+input /echo Ctrl+2 = Protect II
+input /echo Ctrl+3 = Protect III
+input /echo Ctrl+4 = Protect IV
+input /echo Ctrl+6 = Shell
+input /echo Ctrl+7 = Shell II
+input /echo Ctrl+8 = Shell III
+input /echo Ctrl+9 = Shell IV
+input /echo Ctrl+0 = Shell V

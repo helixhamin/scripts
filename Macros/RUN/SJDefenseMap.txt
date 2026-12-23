@@ -1,0 +1,9 @@
+input /echo Alt+1 = Protect
+input /echo Alt+2 = Protect II
+input /echo Alt+3 = Protect III
+input /echo Alt+4 = Protect IV
+input /echo Alt+6 = Shell
+input /echo Alt+7 = Shell II
+input /echo Alt+8 = Shell III
+input /echo Alt+9 = Shell IV
+input /echo Alt+0 = Shell V

@@ -1,0 +1,5 @@
+input /echo Alt+1 = Drain
+input /echo Alt+2 = Aspir
+input /echo Alt+3 = Aspir II
+input /echo Alt+5 = Sleep
+input /echo Alt+6 = Sleep II

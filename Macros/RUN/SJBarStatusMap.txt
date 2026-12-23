@@ -1,0 +1,9 @@
+input /echo Alt+` = Open BarElemental
+input /echo Alt+1 = Barsleep
+input /echo Alt+2 = Barpoison
+input /echo Alt+3 = Barparalyze
+input /echo Alt+4 = Barblind
+input /echo Alt+5 = Barsilence
+input /echo Alt+6 = Barvirus
+input /echo Alt+7 = Barpetrify
+input /echo Alt+8 = Baramnesia

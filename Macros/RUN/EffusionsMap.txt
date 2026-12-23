@@ -1,0 +1,7 @@
+input /echo Ctrl+1 = Swipe
+input /echo Ctrl+2 = Lunge
+input /echo Ctrl+3 = Gambit
+input /echo Ctrl+4 = Rayke
+input /echo Ctrl+5 = Flash
+input /echo Ctrl+6 = Foil
+input /echo Ctrl+7 = Crusade

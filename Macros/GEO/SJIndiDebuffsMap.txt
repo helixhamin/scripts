@@ -1,0 +1,10 @@
+input /echo Alt+1 = Indi-Frailty
+input /echo Alt+2 = Indi-Torpor
+input /echo Alt+3 = Indi-Malaise
+input /echo Alt+4 = Indi-Languor
+input /echo Alt+5 = Indi-Wilt
+input /echo Alt+6 = Indi-Slip
+input /echo Alt+7 = Indi-Fade
+input /echo Alt+8 = Indi-Vex
+input /echo Alt+9 = Indi-Slow
+input /echo Alt+0 = Indi-Paralysis

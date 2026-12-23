@@ -1,0 +1,5 @@
+input /echo Alt+` = Open AeroFire
+input /echo Alt+1 = Aera
+input /echo Alt+2 = Aera II
+input /echo Alt+6 = Fira
+input /echo Alt+7 = Fira II

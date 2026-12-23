@@ -1,0 +1,11 @@
+input /echo Ctrl+` = Open IndiSupport
+input /echo Ctrl+1 = Geo-Fury
+input /echo Ctrl+2 = Geo-Precision
+input /echo Ctrl+3 = Geo-Acumen
+input /echo Ctrl+4 = Geo-Focus
+input /echo Ctrl+5 = Geo-Barrier
+input /echo Ctrl+6 = Geo-Voidance
+input /echo Ctrl+7 = Geo-Fend
+input /echo Ctrl+8 = Geo-Attunement
+input /echo Ctrl+9 = Geo-Haste
+input /echo Ctrl+0 = Geo-Refresh

@@ -1,0 +1,9 @@
+input /echo Alt+` = Open AeraFira
+input /echo Alt+1 = Aero
+input /echo Alt+2 = Aero II
+input /echo Alt+3 = Aero III
+input /echo Alt+4 = Aero IV
+input /echo Alt+6 = Fire
+input /echo Alt+7 = Fire II
+input /echo Alt+8 = Fire III
+input /echo Alt+9 = Fire IV

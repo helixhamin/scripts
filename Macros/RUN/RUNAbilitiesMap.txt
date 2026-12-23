@@ -1,0 +1,9 @@
+input /echo Ctrl+1 = Vallation
+input /echo Ctrl+2 = Valiance
+input /echo Ctrl+3 = Pflug
+input /echo Ctrl+4 = Swordplay
+input /echo Ctrl+5 = Battuta
+input /echo Ctrl+6 = Liement
+input /echo Ctrl+7 = One for All
+input /echo Ctrl+8 = Embolden
+input /echo Ctrl+9 = Vivacious Pulse

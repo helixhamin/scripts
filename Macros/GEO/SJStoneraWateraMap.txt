@@ -1,0 +1,5 @@
+input /echo Alt+` = Open StoneWater
+input /echo Alt+1 = Stonera
+input /echo Alt+2 = Stonera II
+input /echo Alt+6 = Watera
+input /echo Alt+7 = Watera II

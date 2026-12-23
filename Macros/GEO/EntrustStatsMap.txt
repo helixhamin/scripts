@@ -1,0 +1,11 @@
+input /echo Ctrl+` = Open IndiStats
+input /echo Ctrl+1 = Indi-STR
+input /echo Ctrl+2 = Indi-DEX
+input /echo Ctrl+3 = Indi-VIT
+input /echo Ctrl+4 = Indi-AGI
+input /echo Ctrl+5 = Indi-INT
+input /echo Ctrl+6 = Indi-MND
+input /echo Ctrl+7 = Indi-CHR
+input /echo Ctrl+8 = Indi-Regen
+input /echo Ctrl+9 = Indi-Poison
+input /echo Ctrl+0 = Indi-Gravity

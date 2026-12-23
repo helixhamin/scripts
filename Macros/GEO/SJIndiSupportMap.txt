@@ -1,0 +1,10 @@
+input /echo Alt+1 = Indi-Fury
+input /echo Alt+2 = Indi-Precision
+input /echo Alt+3 = Indi-Acumen
+input /echo Alt+4 = Indi-Focus
+input /echo Alt+5 = Indi-Barrier
+input /echo Alt+6 = Indi-Voidance
+input /echo Alt+7 = Indi-Fend
+input /echo Alt+8 = Indi-Attunement
+input /echo Alt+9 = Indi-Haste
+input /echo Alt+0 = Indi-Refresh

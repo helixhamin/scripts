@@ -1,0 +1,9 @@
+input /echo Ctrl+1 = Full Circle
+input /echo Ctrl+2 = Lasting Emanation
+input /echo Ctrl+3 = Ecliptic Attrition
+input /echo Ctrl+4 = Life Cycle
+input /echo Ctrl+5 = Blaze of Glory
+input /echo Ctrl+6 = Dematerialize
+input /echo Ctrl+7 = Concentric Pulse
+input /echo Ctrl+8 = Mending Halation
+input /echo Ctrl+9 = Radial Arcana

@@ -1,0 +1,2 @@
+input /echo Alt+1 = Collimated Fervor
+input /echo Alt+2 = Theurgic Focus

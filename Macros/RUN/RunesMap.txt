@@ -1,0 +1,8 @@
+input /echo Ctrl+1 = Tellus
+input /echo Ctrl+2 = Unda
+input /echo Ctrl+3 = Flabra
+input /echo Ctrl+4 = Ignis
+input /echo Ctrl+5 = Gelus
+input /echo Ctrl+6 = Sulpor
+input /echo Ctrl+7 = Lux
+input /echo Ctrl+8 = Tenebrae

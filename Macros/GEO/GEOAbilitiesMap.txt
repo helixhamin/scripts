@@ -1,0 +1,11 @@
+input /echo Ctrl+` = Open EntrustMenu
+input /echo Ctrl+1 = Collimated Fervor
+input /echo Ctrl+2 = Theurgic Focus
+input /echo Ctrl+3 = Entrust
+input /echo Ctrl+4 = Full Circle
+input /echo Ctrl+5 = Lasting Emanation
+input /echo Ctrl+6 = Ecliptic Attrition
+input /echo Ctrl+7 = Life Cycle
+input /echo Ctrl+8 = Blaze of Glory
+input /echo Ctrl+9 = Dematerialize
+input /echo Ctrl+0 = Concentric Pulse

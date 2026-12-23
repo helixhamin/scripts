@@ -1,0 +1,11 @@
+input /echo Ctrl+` = Open StoneraWatera
+input /echo Ctrl+1 = Stone
+input /echo Ctrl+2 = Stone II
+input /echo Ctrl+3 = Stone III
+input /echo Ctrl+4 = Stone IV
+input /echo Ctrl+5 = Stone V
+input /echo Ctrl+6 = Water
+input /echo Ctrl+7 = Water II
+input /echo Ctrl+8 = Water III
+input /echo Ctrl+9 = Water IV
+input /echo Ctrl+0 = Water V
