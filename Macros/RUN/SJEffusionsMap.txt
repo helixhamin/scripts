@@ -1,6 +1,6 @@
-input /echo Alt+1 = Swipe
-input /echo Alt+2 = Lunge
-input /echo Alt+3 = Gambit
-input /echo Alt+5 = Flash
-input /echo Alt+6 = Foil
-input /echo Alt+7 = Crusade
+input /echo 1 = Swipe
+input /echo 2 = Lunge
+input /echo 3 = Gambit
+input /echo 7 = Crusade
+input /echo 8 = Foil
+input /echo 9 = Flash

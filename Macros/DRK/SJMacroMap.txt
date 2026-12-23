@@ -5,7 +5,7 @@ alt:
 4-/console exec Macros/DRK/SJElementalII.txt
 5-/console exec Macros/DRK/SJElementalIII.txt
 6-/console exec Macros/DRK/SJDOT.txt
-7-/console exec Macros/DRK/SJEnfeeble.txt
+7-
 8-/console exec Macros/DRK/SJAbsorb.txt
 9-/console exec Macros/DRK/SJDrainEnSpikes.txt
-0-
+0-/console exec Macros/DRK/SJEnfeeble.txt

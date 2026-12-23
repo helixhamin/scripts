@@ -1,3 +1,4 @@
+input /echo ` = Open offensive abilities
 input /echo 1 = Dodge
 input /echo 2 = Chakra
 input /echo 3 = Mantra

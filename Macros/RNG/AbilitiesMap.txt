@@ -1,3 +1,4 @@
+input /echo ` = Open Shot
 input /echo 1 = Sharpshot
 input /echo 2 = Scavenge
 input /echo 3 = Camouflage

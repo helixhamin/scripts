@@ -1,4 +1,4 @@
-bind !` exec Macros/Nothing.txt
+bind !` exec Macros/RUN/SJRUNAbilities.txt
 bind !1 exec Abilities/RUN/Tellus.txt
 bind !2 exec Abilities/RUN/Unda.txt
 bind !3 exec Abilities/RUN/Flabra.txt

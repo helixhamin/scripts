@@ -1,10 +1,10 @@
-input /echo 1 = Enthunder II
-input /echo 2 = Enstone II
+input /echo ` = Open tier I enspells
+input /echo 1 = Enstone II
+input /echo 2 = Enwater II
 input /echo 3 = Enaero II
-input /echo 4 = Enblizzard II
-input /echo 5 = Enfire II
-input /echo 6 = Enwater II
-input ----------------------
+input /echo 4 = Enfire II
+input /echo 5 = Enblizzard II
+input /echo 6 = Enthunder II
 input /echo 8 = Blaze Spikes
 input /echo 9 = Ice Spikes
 input /echo 0 = Shock Spikes

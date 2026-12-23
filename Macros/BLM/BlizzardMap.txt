@@ -7,5 +7,4 @@ input /echo 5 = Blizzard V
 input /echo 6 = Blizzard VI
 input /echo 7 = Freeze I
 input /echo 8 = Freeze II
-input /echo 9 = 
 input /echo 0 = Frost

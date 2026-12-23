@@ -1,3 +1,4 @@
+unbind ^`
 bind ^1 exec Abilities/COR/Roll/CorsairsRoll.txt
 bind ^2 exec Abilities/COR/Roll/MagussRoll.txt
 bind ^3 exec Abilities/COR/Roll/HealersRoll.txt

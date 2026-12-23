@@ -1,3 +1,4 @@
+bind ^` exec Macros/Nothing.txt
 bind ^1 exec Spells/EnfeeblingMagic/DOT/Dia.txt
 bind ^2 exec Spells/EnfeeblingMagic/DOT/DiaII.txt
 bind ^3 exec Spells/EnfeeblingMagic/DOT/DiaIII.txt

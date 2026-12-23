@@ -1,6 +1,6 @@
-input /echo Ctrl+1 = Regen
-input /echo Ctrl+2 = Regen II
-input /echo Ctrl+3 = Regen III
-input /echo Ctrl+4 = Regen IV
-input /echo Ctrl+5 = Refresh
-input /echo Ctrl+6 = Vivacious Pulse
+input /echo ` = Vivacious Pulse
+input /echo 5 = Refresh
+input /echo 7 = Regen
+input /echo 8 = Regen II
+input /echo 9 = Regen III
+input /echo 0 = Regen IV

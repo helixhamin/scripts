@@ -1,3 +1,4 @@
+input /echo ` = Open defensive abilities
 input /echo 1 = Boost
 input /echo 2 = Focus
 input /echo 3 = Chi Blast

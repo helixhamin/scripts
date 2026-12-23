@@ -1,7 +1,8 @@
+input /echo ` = Open defensive abilities
 input /echo 1 = Hasso
-input /echo 2 = Meditate
+input /echo 2 = Blade Bash
 input /echo 3 = Sekkanoki
 input /echo 4 = Konzen-ittai
-input /echo 5 = Blade Bash
+input /echo 5 = Meditate
 input /echo 6 = Sengikori
 input /echo 7 = Hagakure

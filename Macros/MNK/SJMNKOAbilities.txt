@@ -1,4 +1,4 @@
-unbind !`
+bind !` exec Macros/MNK/SJMNKDAbilities.txt
 bind !1 exec Abilities/MNK/Boost.txt
 bind !2 exec Abilities/MNK/Focus.txt
 bind !3 exec Abilities/MNK/ChiBlast.txt

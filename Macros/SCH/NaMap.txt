@@ -5,4 +5,4 @@ input /echo 4 = Silena
 input /echo 5 = Cursna
 input /echo 6 = Viruna
 input /echo 7 = Stona
-input /echo 8 = Erase
+input /echo 9 = Erase

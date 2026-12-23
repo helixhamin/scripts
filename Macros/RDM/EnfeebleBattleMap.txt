@@ -1,9 +1,9 @@
-input /echo ` = Enfeeble
+input /echo ` = Open Enfeeble
 input /echo 1 = Paralyze
-input /echo 2 = Blind
-input /echo 3 = Slow
-input /echo 4 = Silence
-input /echo 5 = Distract
-input /echo 6 = Frazzle
-input /echo 7 = Addle
+input /echo 2 = Slow
+input /echo 3 = Silence
+input /echo 4 = Blind
+input /echo 5 = Addle
+input /echo 6 = Distract
+input /echo 7 = Frazzle
 input /echo 8 = Dispel

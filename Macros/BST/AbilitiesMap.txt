@@ -1,3 +1,4 @@
+input /echo ` = Open pet commands
 input /echo 1 = Charm
 input /echo 2 = Gauge
 input /echo 3 = Reward

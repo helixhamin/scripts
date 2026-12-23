@@ -1,3 +1,4 @@
+unbind ^`
 bind ^1 exec Macros/WHM/Targets/Paralyze.txt
 bind ^2 exec Macros/WHM/Targets/Slow.txt
 bind ^3 exec Macros/WHM/Targets/Silence.txt

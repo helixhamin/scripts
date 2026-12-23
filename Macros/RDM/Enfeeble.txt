@@ -1,4 +1,5 @@
-bind ^1 exec Macros/RDM/EnfeebleBattle.txt
+bind ^` exec Macros/RDM/EnfeebleBattle.txt
+bind ^1 exec Macros/Nothing.txt
 bind ^2 exec Spells/EnfeeblingMagic/Inhibiting/Gravity.txt
 bind ^3 exec Spells/EnfeeblingMagic/Inhibiting/GravityII.txt
 bind ^4 exec Spells/EnfeeblingMagic/Inhibiting/Bind.txt

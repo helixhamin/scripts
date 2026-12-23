@@ -1,3 +1,4 @@
+input /echo ` = Open DRG Abilities
 input /echo 1 = Jump
 input /echo 2 = High Jump
 input /echo 3 = Super Jump

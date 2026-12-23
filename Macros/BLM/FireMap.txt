@@ -7,5 +7,4 @@ input /echo 5 = Fire V
 input /echo 6 = Fire VI
 input /echo 7 = Flare I
 input /echo 8 = Flare II
-input /echo 9 = 
 input /echo 0 = Burn

@@ -1,4 +1,4 @@
-unbind !`
+bind !` exec Macros/THF/SJTHFAbilities2.txt
 bind !1 exec Abilities/THF/Steal.txt
 bind !2 exec Abilities/THF/Flee.txt
 bind !3 exec Abilities/THF/Mug.txt

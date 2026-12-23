@@ -1,7 +1,8 @@
-input /echo 1 = Bewitching Etude
-input /echo 2 = Logical Etude
-input /echo 3 = Sage Etude
+input /echo ` = Open Etudes
+input /echo 1 = Herculean Etude
+input /echo 2 = Uncanny Etude
+input /echo 3 = Vital Etude
 input /echo 4 = Swift Etude
-input /echo 5 = Vital Etude
-input /echo 6 = Uncanny Etude
-input /echo 7 = Herculean Etude
+input /echo 5 = Sage Etude
+input /echo 6 = Logical Etude
+input /echo 7 = Bewitching Etude

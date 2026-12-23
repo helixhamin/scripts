@@ -7,5 +7,4 @@ input /echo 5 = Thunder V
 input /echo 6 = Thunder VI
 input /echo 7 = Burst I
 input /echo 8 = Burst II
-input /echo 9 = 
 input /echo 0 = Shock

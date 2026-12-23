@@ -1,3 +1,4 @@
+input /echo ` = Open THF Abilities2
 input /echo 1 = Steal
 input /echo 2 = Flee
 input /echo 3 = Mug

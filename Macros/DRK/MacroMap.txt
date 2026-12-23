@@ -1,11 +1,11 @@
 ctrl:
 1-/console exec Macros/DRK/DRKAbilities.txt
-2-/console exec Macros/DRK/SUB.txt
+2-
 3-/console exec Macros/DRK/Elemental.txt
 4-/console exec Macros/DRK/ElementalII.txt
 5-/console exec Macros/DRK/ElementalIII.txt
 6-/console exec Macros/DRK/DOT.txt
-7-/console exec Macros/DRK/Enfeeble.txt
+7-
 8-/console exec Macros/DRK/Absorb.txt
 9-/console exec Macros/DRK/DrainEnSpikes.txt
-0-/console exec Macros/DRK/
+0-/console exec Macros/DRK/Enfeeble.txt

@@ -1,3 +1,4 @@
-input /echo 2 = Ancient Circle
+input /echo ` = Open Jumps
+input /echo 1 = Ancient Circle
 input /echo 3 = Angon
-input /echo 4 = Dragon Breaker
+input /echo 9 = Dragon Breaker

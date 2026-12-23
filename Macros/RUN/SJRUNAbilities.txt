@@ -1,4 +1,4 @@
-bind !` exec Macros/Nothing.txt
+bind !` exec Macros/RUN/SJRunes.txt
 bind !1 exec Abilities/RUN/Vallation.txt
 bind !2 exec Abilities/RUN/Valiance.txt
 bind !3 exec Abilities/RUN/Pflug.txt

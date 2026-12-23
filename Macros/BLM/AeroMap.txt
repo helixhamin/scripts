@@ -7,5 +7,4 @@ input /echo 5 = Aero V
 input /echo 6 = Aero VI
 input /echo 7 = Tornado I
 input /echo 8 = Tornado II
-input /echo 9 = 
 input /echo 0 = Choke

@@ -1,5 +1,5 @@
-input /echo 1 = White Grimoire binds
-input /echo 2 = Black Grimoire binds
+input /echo 1 = Open White Grimoire
+input /echo 2 = Open Black Grimoire
 input /echo 3 = Light Arts
 input /echo 4 = Dark Arts
 input /echo 5 = Sublimation

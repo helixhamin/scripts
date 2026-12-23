@@ -1,6 +1,6 @@
 ctrl:
 1-/console exec Macros/SCH/SCHAbilities.txt
-2-/console exec Macros/SCH/SUB.txt
+2-
 3-/console exec Macros/SCH/Healing.txt
 4-/console exec Macros/SCH/Enhance.txt
 5-/console exec Macros/SCH/Na.txt

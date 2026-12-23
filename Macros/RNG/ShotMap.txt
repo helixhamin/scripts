@@ -1,3 +1,4 @@
+input /echo ` = Open RNG Abilities
 input /echo 1 = Velocity Shot
 input /echo 2 = Unlimited Shot
 input /echo 3 = Flashy Shot

@@ -1,4 +1,4 @@
-unbind !`
+bind !` exec Macros/Nothing.txt
 bind !1 exec Macros/WHM/Targets/Banish.txt
 bind !2 exec Macros/WHM/Targets/BanishII.txt
 bind !3 exec Macros/WHM/Targets/BanishIII.txt

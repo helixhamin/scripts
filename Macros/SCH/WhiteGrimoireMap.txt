@@ -1,3 +1,4 @@
+input /echo ` = Open Black Grimoire
 input /echo 1 = Penury
 input /echo 2 = Addendum: White
 input /echo 3 = Celerity

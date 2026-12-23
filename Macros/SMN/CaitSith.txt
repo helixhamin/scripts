@@ -1,7 +1,8 @@
-bind ^1 exec Abilities/SMN/CaitSith/CaitSith.txt
+bind ^` exec Macros/Nothing.txt
+bind ^1 input /ma "Cait Sith" <me>
 bind ^2 exec Abilities/SMN/CaitSith/RegalScratch.txt
 bind ^3 exec Abilities/SMN/CaitSith/LevelHoly.txt
-bind ^4 exec exec Macros/Nothing.txt
+bind ^4 exec Macros/Nothing.txt
 bind ^5 exec Abilities/SMN/CaitSith/RaiseII.txt
 bind ^6 exec Abilities/SMN/CaitSith/MewingLullaby.txt
 bind ^7 exec Abilities/SMN/CaitSith/ReraiseII.txt

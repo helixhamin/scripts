@@ -1,3 +1,4 @@
+input /echo ` = Open THF Abilities
 input /echo 1 = Sneak Attack
 input /echo 2 = Trick Attack
 input /echo 3 = Accomplice

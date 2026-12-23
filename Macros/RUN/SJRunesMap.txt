@@ -1,8 +1,9 @@
-input /echo Alt+1 = Tellus
-input /echo Alt+2 = Unda
-input /echo Alt+3 = Flabra
-input /echo Alt+4 = Ignis
-input /echo Alt+5 = Gelus
-input /echo Alt+6 = Sulpor
-input /echo Alt+7 = Lux
-input /echo Alt+8 = Tenebrae
+input /echo ` = Open RUN Abilities
+input /echo 1 = Tellus
+input /echo 2 = Unda
+input /echo 3 = Flabra
+input /echo 4 = Ignis
+input /echo 5 = Gelus
+input /echo 6 = Sulpor
+input /echo 7 = Lux
+input /echo 8 = Tenebrae

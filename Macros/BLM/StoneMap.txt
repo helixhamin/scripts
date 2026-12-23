@@ -7,5 +7,4 @@ input /echo 5 = Stone V
 input /echo 6 = Stone VI
 input /echo 7 = Quake I
 input /echo 8 = Quake II
-input /echo 9 = 
 input /echo 0 = Rasp

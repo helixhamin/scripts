@@ -3,10 +3,10 @@ bind !1 exec Abilities/RUN/Swipe.txt
 bind !2 exec Abilities/RUN/Lunge.txt
 bind !3 exec Abilities/RUN/Gambit.txt
 bind !4 exec Macros/Nothing.txt
-bind !5 exec Macros/RUN/Targets/Flash.txt
-bind !6 exec Spells/EnhancingMagic/Defense/Foil.txt
+bind !5 exec Macros/Nothing.txt
+bind !6 exec Macros/Nothing.txt
 bind !7 exec Spells/EnhancingMagic/EnmityControl/Crusade.txt
-bind !8 exec Macros/Nothing.txt
-bind !9 exec Macros/Nothing.txt
+bind !8 exec Spells/EnhancingMagic/Defense/Foil.txt
+bind !9 exec Macros/RUN/Targets/Flash.txt
 bind !0 exec Macros/Nothing.txt
 bind !- exec Macros/RUN/SJEffusionsMap.txt

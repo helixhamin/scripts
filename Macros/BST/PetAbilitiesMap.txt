@@ -1,3 +1,4 @@
+input /echo ` = Open BST Abilities
 input /echo 1 = Fight
 input /echo 2 = Heel
 input /echo 3 = Stay

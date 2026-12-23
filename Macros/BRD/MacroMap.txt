@@ -1,6 +1,6 @@
 ctrl:
 1-/console exec Macros/BRD/BRDAbilities.txt
-2-/console exec Macros/BRD/SUB.txt
+2-
 3-/console exec Macros/BRD/Carols.txt
 4-/console exec Macros/BRD/Debuffs.txt
 5-/console exec Macros/BRD/Threnodies.txt

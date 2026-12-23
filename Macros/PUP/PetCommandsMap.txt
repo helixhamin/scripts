@@ -1,3 +1,4 @@
+input /echo ` = Open PUP Abilities
 input /echo 1 = Deploy
-input /echo 2 = Deactivate
-input /echo 3 = Retrieve
+input /echo 2 = Retrieve
+input /echo 5 = Deactivate

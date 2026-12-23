@@ -1,3 +1,4 @@
+input /echo ` = Open Pet Commands
 input /echo 1 = Activate
 input /echo 2 = Deus Ex Automata
 input /echo 3 = Repair

@@ -1,6 +1,6 @@
-input /echo Alt+1 = Aquaveil
-input /echo Alt+2 = Blink
-input /echo Alt+3 = Stoneskin
-input /echo Alt+4 = Phalanx
-input /echo Alt+6 = Crusade
-input /echo Alt+7 = Foil
+input /echo 3 = Aquaveil
+input /echo 4 = Blink
+input /echo 5 = Phalanx
+input /echo 6 = Stoneskin
+input /echo 7 = Crusade
+input /echo 8 = Foil

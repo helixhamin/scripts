@@ -1,3 +1,4 @@
+unbind ^`
 bind ^1 exec Spells/Song/Resistance/HerbPastoral.txt
 bind ^2 exec Spells/Song/Resistance/ScopsOperetta.txt
 bind ^3 exec Spells/Song/Resistance/FowlAubade.txt

@@ -1,4 +1,4 @@
-input /echo ` = Dark
-input /echo 1 = Bio
-input /echo 2 = Bio II
-input /echo 3 = Bio III
+input /echo ` = Open Dark
+input /echo 4 = Bio
+input /echo 5 = Bio II
+input /echo 6 = Bio III

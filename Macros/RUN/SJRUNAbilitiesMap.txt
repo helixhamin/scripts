@@ -1,8 +1,9 @@
-input /echo Alt+1 = Vallation
-input /echo Alt+2 = Valiance
-input /echo Alt+3 = Pflug
-input /echo Alt+4 = Swordplay
-input /echo Alt+6 = Liement
-input /echo Alt+7 = One for All
-input /echo Alt+8 = Embolden
-input /echo Alt+9 = Vivacious Pulse
+input /echo ` = Open Runes
+input /echo 1 = Vallation
+input /echo 2 = Valiance
+input /echo 3 = Pflug
+input /echo 4 = Swordplay
+input /echo 6 = Liement
+input /echo 7 = One for All
+input /echo 8 = Embolden
+input /echo 9 = Vivacious Pulse

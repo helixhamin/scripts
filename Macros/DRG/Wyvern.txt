@@ -1,3 +1,4 @@
+unbind ^`
 bind ^1 exec Abilities/DRG/Wyvern/Dismiss.txt
 bind ^2 exec Abilities/DRG/Wyvern/SpiritLink.txt
 bind ^3 exec Abilities/DRG/Wyvern/DeepBreathing.txt

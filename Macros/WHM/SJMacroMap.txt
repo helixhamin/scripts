@@ -2,10 +2,10 @@ alt:
 1-/console exec Macros/WHM/SJWHMAbilities.txt
 2-
 3-/console exec Macros/WHM/SJHealing.txt
-4-/console exec Macros/WHM/SJGaHealing.txt
-5-/console exec Macros/WHM/SJEnhance.txt
+4-/console exec Macros/WHM/SJEnhance.txt
+5-/console exec Macros/WHM/SJNa.txt
 6-/console exec Macros/WHM/SJBarElemental.txt
-7-/console exec Macros/WHM/SJNa.txt
+7-/console exec Macros/WHM/SJGaHealing.txt
 8-/console exec Macros/WHM/SJEnfeebleDOT.txt
 9-/console exec Macros/WHM/SJBoost.txt
 0-/console exec Macros/WHM/SJDivine.txt

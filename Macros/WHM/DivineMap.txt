@@ -5,6 +5,5 @@ input /echo 4 = Holy
 input /echo 5 = Holy II
 input /echo 6 = Banishga
 input /echo 7 = Banishga II
-input /echo ---------------
 input /echo 9 = Flash
 input /echo 0 = Repose
