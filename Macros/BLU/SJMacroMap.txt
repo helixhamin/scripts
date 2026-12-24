@@ -1,11 +1,11 @@
 alt:
 1-/console exec Macros/BLU/SJBLUAbilities.txt
 2-
-3-
-4-
-5-
-6-
+3-/console blumacros physical
+4-/console blumacros magic
+5-/console blumacros support
+6-/console blumacros enfeeble
 7-
-8-
-9-
-0-
+8-/console blumacros chain
+9-/console blumacros combo
+0-/console blumacros burst
