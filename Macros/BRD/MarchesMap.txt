@@ -1,0 +1,7 @@
+input /echo ` = Open MinneMinuet
+input /echo 1 = Honor March
+input /echo 2 = Aria of Passion
+input /echo 4 = Blade Madrigal
+input /echo 5 = Dragonfoe Mambo
+input /echo 6 = Victory March
+input /echo 7 = Archer's Prelude

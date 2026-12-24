@@ -1,0 +1,11 @@
+input /echo ` = Open Stats
+input /echo 1 = Knight's Minne
+input /echo 2 = Knight's Minne II
+input /echo 3 = Knight's Minne III
+input /echo 4 = Knight's Minne IV
+input /echo 5 = Knight's Minne V
+input /echo 6 = Valor Minuet
+input /echo 7 = Valor Minuet II
+input /echo 8 = Valor Minuet III
+input /echo 9 = Valor Minuet IV
+input /echo 0 = Valor Minuet V

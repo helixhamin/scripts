@@ -1,0 +1,4 @@
+input /echo ` = Open Enhancing
+input /echo 1 = Utsusemi: Ichi
+input /echo 2 = Utsusemi: Ni
+input /echo 3 = Utsusemi: San

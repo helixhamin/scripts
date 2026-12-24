@@ -4,3 +4,4 @@ input /echo 3 = Troubadour
 input /echo 4 = Tenuto
 input /echo 5 = Marcato
 input /echo 6 = Clarion Call
+input /echo 0 = Open SP

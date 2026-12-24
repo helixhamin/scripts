@@ -1,0 +1,11 @@
+input /echo ` = Open RecoveryMisc
+input /echo 1 = Army's Paeon
+input /echo 2 = Army's Paeon II
+input /echo 3 = Army's Paeon III
+input /echo 4 = Army's Paeon IV
+input /echo 5 = Army's Paeon V
+input /echo 6 = Army's Paeon VI
+input /echo 7 = Mage's Ballad II
+input /echo 8 = Mage's Ballad III
+input /echo 9 = Chocobo Mazurka
+input /echo 0 = Puppet's Operetta

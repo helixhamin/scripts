@@ -1,2 +1,1 @@
-input /echo Tool:Shihei Enhance:Create 5 shadows
-/ma "Utsusemi: San" <me>
+input /nin "Utsusemi: San" <me>

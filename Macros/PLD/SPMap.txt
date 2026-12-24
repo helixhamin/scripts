@@ -1,0 +1,5 @@
+input /echo PLD SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open PLDAbilities
+input /echo 1 = Majesty
+input /echo 8 = Invincible
+input /echo 9 = Intervene

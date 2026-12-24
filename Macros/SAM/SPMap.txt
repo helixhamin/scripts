@@ -1,0 +1,4 @@
+input /echo SAM SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open SAMOAbilities
+input /echo 8 = Meikyo Shisui
+input /echo 9 = Yaegasumi

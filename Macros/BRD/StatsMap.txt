@@ -5,3 +5,4 @@ input /echo 4 = Sword Madrigal
 input /echo 5 = Sheepfoe Mambo
 input /echo 6 = Advancing March
 input /echo 7 = Hunter's Prelude
+input /echo ` = Open Marches

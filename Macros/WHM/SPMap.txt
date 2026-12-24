@@ -1,0 +1,4 @@
+input /echo WHM SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open WHMAbilities
+input /echo 8 = Benediction
+input /echo 9 = Asylum

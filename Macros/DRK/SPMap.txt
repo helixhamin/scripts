@@ -1,0 +1,5 @@
+input /echo DRK SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open DRKAbilities
+input /echo 1 = Consume Mana
+input /echo 8 = Blood Weapon
+input /echo 9 = Soul Enslavement

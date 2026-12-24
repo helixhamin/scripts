@@ -1,0 +1,10 @@
+input /echo ` = Open Boost
+input /echo 1 = Teleport-Dem
+input /echo 2 = Teleport-Holla
+input /echo 3 = Teleport-Mea
+input /echo 4 = Teleport-Altep
+input /echo 5 = Teleport-Yhoat
+input /echo 6 = Teleport-Vahzl
+input /echo 7 = Recall-Jugner
+input /echo 8 = Recall-Meriph
+input /echo 9 = Recall-Pashh

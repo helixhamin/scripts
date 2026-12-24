@@ -1,0 +1,13 @@
+bind ^` exec Macros/BST/BSTPetAbilities.txt
+bind ^1 exec Abilities/BST/PetCommands/Ready1.txt
+bind ^2 exec Abilities/BST/PetCommands/Ready2.txt
+bind ^3 exec Abilities/BST/PetCommands/Ready3.txt
+bind ^4 exec Abilities/BST/PetCommands/Ready4.txt
+bind ^5 exec Abilities/BST/PetCommands/Ready5.txt
+bind ^6 exec Abilities/BST/PetCommands/Ready6.txt
+bind ^7 exec Abilities/BST/PetCommands/Ready7.txt
+bind ^8 exec Macros/Nothing.txt
+bind ^9 exec Macros/Nothing.txt
+bind ^0 exec Macros/Nothing.txt
+bind ^- exec Macros/BST/ReadyMap.txt
+exec Abilities/BST/PetCommands/Ready.txt

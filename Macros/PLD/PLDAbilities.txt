@@ -1,4 +1,4 @@
-unbind ^`
+bind ^` exec Macros/PLD/SP.txt
 bind ^1 exec Abilities/PLD/HolyCircle.txt
 bind ^2 exec Abilities/PLD/ShieldBash.txt
 bind ^3 exec Abilities/PLD/Sentinel.txt
@@ -9,4 +9,4 @@ bind ^7 exec Abilities/PLD/Chivalry.txt
 bind ^8 exec Abilities/PLD/DivineEmblem.txt
 bind ^9 exec Abilities/PLD/Sepulcher.txt
 bind ^0 exec Abilities/PLD/Palisade.txt
-bind ^- exec Macros/PLD/AbilitiesMap.txt
+bind ^- exec Macros/PLD/AbilitiesMapMain.txt

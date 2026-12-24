@@ -6,3 +6,4 @@ input /echo 5 = Efflux
 input /echo 6 = Unbridled Learning
 input /echo 7 = Unbridled Wisdom
 input /echo 8 = Azure Lore
+input /echo 0 = Open SP

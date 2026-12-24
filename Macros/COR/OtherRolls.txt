@@ -1,4 +1,4 @@
-unbind ^`
+bind ^` exec Macros/COR/ExtraRolls.txt
 bind ^1 exec Abilities/COR/Roll/BoltersRoll.txt
 bind ^2 exec Abilities/COR/Roll/CastersRoll.txt
 bind ^3 exec Abilities/COR/Roll/CoursersRoll.txt

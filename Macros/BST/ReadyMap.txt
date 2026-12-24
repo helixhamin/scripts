@@ -1,0 +1,9 @@
+input /echo Ready slots depend on your pet. Use /bstpet to list moves.
+input /echo ` = Open BSTPetAbilities
+input /echo 1 = Ready 1
+input /echo 2 = Ready 2
+input /echo 3 = Ready 3
+input /echo 4 = Ready 4
+input /echo 5 = Ready 5
+input /echo 6 = Ready 6
+input /echo 7 = Ready 7

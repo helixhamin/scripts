@@ -1,0 +1,10 @@
+input /echo ` = Open Enfeeble
+input /echo 1 = Paralyze II
+input /echo 2 = Slow II
+input /echo 3 = Inundation
+input /echo 4 = Blind II
+input /echo 5 = Addle II
+input /echo 6 = Distract II
+input /echo 7 = Frazzle II
+input /echo 9 = Distract III
+input /echo 0 = Frazzle III

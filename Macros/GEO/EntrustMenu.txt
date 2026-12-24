@@ -8,5 +8,5 @@ bind ^6 exec Macros/Nothing.txt
 bind ^7 exec Macros/Nothing.txt
 bind ^8 exec Macros/Nothing.txt
 bind ^9 exec Macros/Nothing.txt
-bind ^0 exec Macros/Nothing.txt
+bind ^0 exec Macros/GEO/SP.txt
 bind ^- exec Macros/GEO/EntrustMenuMap.txt

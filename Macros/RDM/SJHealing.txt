@@ -1,4 +1,4 @@
-bind !` exec Macros/Nothing.txt
+bind !` exec Macros/RDM/SJRecovery.txt
 bind !1 exec Spells/HealingMagic/HPRecovery/Cure.txt
 bind !2 exec Spells/HealingMagic/HPRecovery/CureII.txt
 bind !3 exec Spells/HealingMagic/HPRecovery/CureIII.txt

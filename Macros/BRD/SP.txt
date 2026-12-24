@@ -1,0 +1,13 @@
+bind ^` exec Macros/BRD/BRDAbilities.txt
+bind ^1 exec Macros/Nothing.txt
+bind ^2 exec Macros/Nothing.txt
+bind ^3 exec Macros/Nothing.txt
+bind ^4 exec Macros/Nothing.txt
+bind ^5 exec Macros/Nothing.txt
+bind ^6 exec Macros/Nothing.txt
+bind ^7 exec Macros/Nothing.txt
+bind ^8 exec Abilities/BRD/SoulVoice.txt
+bind ^9 exec Abilities/BRD/ClarionCall.txt
+bind ^0 exec Macros/Nothing.txt
+bind ^- exec Macros/BRD/SPMap.txt
+exec Macros/BRD/SPMap.txt

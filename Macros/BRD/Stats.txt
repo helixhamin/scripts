@@ -1,4 +1,4 @@
-unbind ^`
+bind ^` exec Macros/BRD/Marches.txt
 bind ^1 exec Spells/Song/Stats/KnightsMinne.txt
 bind ^2 exec Spells/Song/Stats/ValorMinuet.txt
 bind ^3 exec Macros/Nothing.txt

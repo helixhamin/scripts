@@ -1,4 +1,4 @@
-bind ^` exec Macros/RDM/Enhance.txt
+bind ^` exec Macros/RDM/Buffs.txt
 bind ^1 exec Spells/EnhancingMagic/StatBoosts/GainSTR.txt
 bind ^2 exec Spells/EnhancingMagic/StatBoosts/GainDEX.txt
 bind ^3 exec Spells/EnhancingMagic/StatBoosts/GainVIT.txt

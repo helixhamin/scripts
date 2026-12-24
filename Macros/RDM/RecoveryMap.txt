@@ -1,0 +1,7 @@
+input /echo ` = Open Healing
+input /echo 1 = Raise
+input /echo 2 = Raise II
+input /echo 3 = Deodorize
+input /echo 4 = Sneak
+input /echo 5 = Invisible
+input /echo 6 = Refresh III

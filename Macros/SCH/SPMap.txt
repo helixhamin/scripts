@@ -1,0 +1,4 @@
+input /echo SCH SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open SCHAbilities
+input /echo 8 = Tabula Rasa
+input /echo 9 = Caper Emissarius

@@ -1,0 +1,13 @@
+bind ^` exec Macros/PLD/PLDAbilities.txt
+bind ^1 exec Abilities/PLD/Majesty.txt
+bind ^2 exec Macros/Nothing.txt
+bind ^3 exec Macros/Nothing.txt
+bind ^4 exec Macros/Nothing.txt
+bind ^5 exec Macros/Nothing.txt
+bind ^6 exec Macros/Nothing.txt
+bind ^7 exec Macros/Nothing.txt
+bind ^8 exec Abilities/PLD/Invincible.txt
+bind ^9 exec Abilities/PLD/Intervene.txt
+bind ^0 exec Macros/Nothing.txt
+bind ^- exec Macros/PLD/SPMap.txt
+exec Macros/PLD/SPMap.txt

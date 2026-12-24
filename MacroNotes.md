@@ -150,31 +150,63 @@ Main page filenames without `.txt`, or addon commands for SMN slots 4–7. A das
 | 21 | GEO | GEOAbilities | — | IndiSupport | IndiDebuffs | IndiStats | StoneWater | AeroFire | BlizzardThunder | Dark | Luopan |
 | 22 | RUN | RUNAbilities | — | Runes | Enhance | Effusions | BarElemental | BarStatus | Recovery | Defense | Spikes |
 
+## Additional pages and SP abilities
+
+These additions use existing client commands. Keep slot 2 reserved. Clear the active row with Ctrl+= or Alt+= before opening another client macro. After loading a page, keep the same modifier for all keys. Minus shows the current list. The spell pages also have Alt versions. They follow the same full-level layout and do not check server eligibility.
+
+### SP access
+
+Open Ctrl+1. Use Ctrl+0 for SP except on WAR, BLM, PLD, DRK and SMN, where Ctrl+backtick opens SP. On GEO, use Ctrl+backtick for EntrustMenu, then Ctrl+0. Entering the page displays the choices. Ctrl+8 uses the level 1 SP ability and Ctrl+9 the level 96 ability. Ctrl+backtick returns to the primary abilities. Existing direct shortcuts remain active. On PLD and DRK the SP page also has Majesty and Consume Mana respectively on Ctrl+1.
+
+### Spell and pet navigation
+
+Each row begins at a client slot. Follow the keys in order. Backtick cycles through each sequence and returns to its starting page.
+
+| Job | Slot | Keys and destinations |
+|---|---|---|
+| WHM | 4 | 8–0 for Deodorize, Sneak and Invisible. Backtick cycles through party and individual defense tiers. |
+| WHM | 7 | Backtick opens Revive with Raise, Arise, Reraise and Full Cure on 9. |
+| WHM | 9 | Backtick opens Teleport and Recall. |
+| BLM | 9 | 5 for Aspir III and 6 for Death. Backtick steps through DarkDOT and Travel. |
+| RDM | 3 | Backtick opens Recovery with Raise, stealth and Refresh III. |
+| RDM | 4 | Backtick steps through Gain, Buffs and Defense. |
+| RDM | 0 | Backtick steps through EnfeebleBattle and Debuffs, including Inundation. |
+| PLD | 3, 5 | HealingSpell 5 for Raise and OffensiveSpell 3 for Banishga. |
+| DRK | 9 | 5 for Drain III and 9 for Tractor. |
+| BST | 3 | 9 lists Ready moves. Use 1–7 for the current pet's numbered moves. Backtick returns. |
+| BRD | 4, 5, 7, 8 | Backtick opens Requiem, Threnodies II, recovery tiers or Marches respectively. Another press from Marches opens Minne and Minuet. |
+| NIN | 4 | Backtick opens Shadows. 3 casts Utsusemi San. |
+| COR | 6 | Backtick opens Naturalist's and Runeist's Rolls. |
+| SCH | 3 | 5 opens Revive. Backtick continues to Defense and then Healing. |
+| SCH | 9 | Backtick cycles through Helix, Storm II and Helix II. Helix II keys 9 and 0 cast Embrava and Kaustra. |
+
+BST uses the game's /bstpet numbering. Only use a listed number for the active pet. Equipment, job points, buffs, spell sets and unlocks still apply. Opening a page does not activate SP abilities or equip instruments.
+
 ## Primary ability keys
 
 Open client slot 1, then use the keys below. These are the Ctrl actions. Alt uses the same positions with gaps where an action is omitted. A page name opens a submenu. See the minus-key help in the active layout for availability.
 
 | Job | Backtick | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| WAR | — | Provoke | Berserk | Defender | Warcry | Aggressor | Retaliation | Warrior's Charge | Tomahawk | Restraint | Blood Rage |
-| MNK | Open defensive abilities | Boost | Focus | Chi Blast | Counterstance | Footwork | Formless Strikes | Impetus | — | — | — |
-| WHM | — | Divine Seal | Afflatus Solace | Afflatus Misery | Devotion | Martyr | Divine Caress | Sacrosanctity | — | — | — |
-| BLM | — | Elemental Seal | Mana Wall | Enmity Douse | Manawell | Subtle Sorcery | — | Blaze Spikes | Ice Spikes | Shock Spikes | Meteor |
-| RDM | — | Convert | Composure | Saboteur | Spontaneity | Temper | — | — | — | — | — |
-| THF | Open THF Abilities2 | Steal | Flee | Mug | Hide | Assassin's Charge | Feint | Despoil | Conspirator | Bully | — |
-| PLD | — | Holy Circle | Shield Bash | Sentinel | Cover | Rampart | Fealty | Chivalry | Divine Emblem | Sepulcher | Palisade |
-| DRK | — | Arcane Circle | Weapon Bash | Last Resort | Souleater | Dark Seal | Diabolic Eye | Nether Void | Scarlet Delirium | Arcane Crest | Soul Enslavement |
-| BST | Open pet commands | Charm | Gauge | Reward | Call Beast | Bestial Loyalty | Tame | Feral Howl | Killer Instinct | Unleash | — |
-| BRD | — | Pianissimo | Nightingale | Troubadour | Tenuto | Marcato | Clarion Call | — | — | — | — |
-| RNG | Open Shot | Sharpshot | Scavenge | Camouflage | Barrage | Shadowbind | — | — | — | — | — |
-| SAM | Open defensive abilities | Hasso | Blade Bash | Sekkanoki | Konzen-ittai | Meditate | Sengikori | Hagakure | — | — | — |
-| NIN | — | Yonin | Innin | Sange | Futae | Issekigan | — | — | — | — | — |
-| DRG | Open Jumps | Ancient Circle | — | Angon | Call Wyvern | — | — | — | — | Dragon Breaker | — |
-| SMN | — | Elemental Siphon | Apogee | Mana Cede | Assault | Release | Retreat | Avatar's Favor | Atomos | Alexander | Odin |
-| BLU | — | Burst Affinity | Chain Affinity | Convergence | Diffusion | Efflux | Unbridled Learning | Unbridled Wisdom | — | — | — |
-| COR | Open Quickdraw | Double-Up | Random Deal | Snake Eye | Fold | Triple Shot | Cutting Cards | — | — | — | — |
-| PUP | Open Pet Commands | Activate | Deus Ex Automata | Repair | Maintenance | Role Reversal | Ventriloquy | Tactical Switch | Cooldown | Heady Artifice | — |
-| DNC | Open Sambas | Contradance | Saber Dance | Fan Dance | No Foot Rise | Presto | Grand Pas | — | — | — | — |
-| SCH | — | Open White Grimoire | Open Black Grimoire | Light Arts | Dark Arts | Sublimation | Modus Veritas | Enlightenment | Libra | — | — |
+| WAR | Open SP | Provoke | Berserk | Defender | Warcry | Aggressor | Retaliation | Warrior's Charge | Tomahawk | Restraint | Blood Rage |
+| MNK | Open defensive abilities | Boost | Focus | Chi Blast | Counterstance | Footwork | Formless Strikes | Impetus | — | — | Open SP |
+| WHM | — | Divine Seal | Afflatus Solace | Afflatus Misery | Devotion | Martyr | Divine Caress | Sacrosanctity | — | — | Open SP |
+| BLM | Open SP | Elemental Seal | Mana Wall | Enmity Douse | Manawell | Subtle Sorcery | Cascade | Blaze Spikes | Ice Spikes | Shock Spikes | Meteor |
+| RDM | — | Convert | Composure | Saboteur | Spontaneity | Temper | — | — | — | — | Open SP |
+| THF | Open THF Abilities2 | Steal | Flee | Mug | Hide | Assassin's Charge | Feint | Despoil | Conspirator | Bully | Open SP |
+| PLD | Open SP | Holy Circle | Shield Bash | Sentinel | Cover | Rampart | Fealty | Chivalry | Divine Emblem | Sepulcher | Palisade |
+| DRK | Open SP | Arcane Circle | Weapon Bash | Last Resort | Souleater | Dark Seal | Diabolic Eye | Nether Void | Scarlet Delirium | Arcane Crest | Soul Enslavement |
+| BST | Open pet commands | Charm | Gauge | Reward | Call Beast | Bestial Loyalty | Tame | Feral Howl | Killer Instinct | Unleash | Open SP |
+| BRD | — | Pianissimo | Nightingale | Troubadour | Tenuto | Marcato | Clarion Call | — | — | — | Open SP |
+| RNG | Open Shot | Sharpshot | Scavenge | Camouflage | Barrage | Shadowbind | Hover Shot | — | — | — | Open SP |
+| SAM | Open defensive abilities | Hasso | Blade Bash | Sekkanoki | Konzen-ittai | Meditate | Sengikori | Hagakure | — | — | Open SP |
+| NIN | — | Yonin | Innin | Sange | Futae | Issekigan | — | — | — | — | Open SP |
+| DRG | Open Jumps | Ancient Circle | Spirit Bond | Angon | Call Wyvern | — | — | — | — | Dragon Breaker | Open SP |
+| SMN | Open SP | Elemental Siphon | Apogee | Mana Cede | Assault | Release | Retreat | Avatar's Favor | Atomos | Alexander | Odin |
+| BLU | — | Burst Affinity | Chain Affinity | Convergence | Diffusion | Efflux | Unbridled Learning | Unbridled Wisdom | Azure Lore | — | Open SP |
+| COR | Open Quickdraw | Double-Up | Random Deal | Snake Eye | Fold | Triple Shot | Cutting Cards | Crooked Cards | — | — | Open SP |
+| PUP | Open Pet Commands | Activate | Deus Ex Automata | Repair | Maintenance | Role Reversal | Ventriloquy | Tactical Switch | Cooldown | Heady Artifice | Open SP |
+| DNC | Open Sambas | Contradance | Saber Dance | Fan Dance | No Foot Rise | Presto | Grand Pas | — | — | — | Open SP |
+| SCH | — | Open White Grimoire | Open Black Grimoire | Light Arts | Dark Arts | Sublimation | Modus Veritas | Enlightenment | Libra | — | Open SP |
 | GEO | Open EntrustMenu | Collimated Fervor | Theurgic Focus | Entrust | Full Circle | Lasting Emanation | Ecliptic Attrition | Life Cycle | Blaze of Glory | Dematerialize | Concentric Pulse |
-| RUN | Open Runes | Vallation | Valiance | Pflug | Swordplay | Battuta | Liement | One for All | Embolden | Vivacious Pulse | — |
+| RUN | Open Runes | Vallation | Valiance | Pflug | Swordplay | Battuta | Liement | One for All | Embolden | Vivacious Pulse | Open SP |

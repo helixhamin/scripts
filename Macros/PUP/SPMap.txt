@@ -1,0 +1,4 @@
+input /echo PUP SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open PUPAbilities
+input /echo 8 = Overdrive
+input /echo 9 = Heady Artifice

@@ -1,0 +1,4 @@
+input /echo RDM SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open RDMAbilities
+input /echo 8 = Chainspell
+input /echo 9 = Stymie

@@ -1,4 +1,4 @@
-bind ^` exec Macros/Nothing.txt
+bind ^` exec Macros/DRK/SP.txt
 bind ^1 exec Abilities/DRK/ArcaneCircle.txt
 bind ^2 exec Abilities/DRK/WeaponBash.txt
 bind ^3 exec Abilities/DRK/LastResort.txt

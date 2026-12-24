@@ -1,0 +1,3 @@
+input /echo ` = Open OtherRolls
+input /echo 1 = Naturalist's Roll
+input /echo 2 = Runeist's Roll

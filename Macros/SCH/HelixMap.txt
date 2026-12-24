@@ -1,4 +1,4 @@
-input /echo ` = Open Storm
+input /echo ` = Open StormII
 input /echo 1 = Geohelix
 input /echo 2 = Hydrohelix
 input /echo 3 = Anemohelix

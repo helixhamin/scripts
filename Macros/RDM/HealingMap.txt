@@ -1,3 +1,4 @@
+input /echo ` = Open Recovery
 input /echo 1 = Cure
 input /echo 2 = Cure II
 input /echo 3 = Cure III

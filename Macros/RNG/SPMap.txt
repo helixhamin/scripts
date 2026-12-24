@@ -1,0 +1,4 @@
+input /echo RNG SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open RNGAbilities
+input /echo 8 = Eagle Eye Shot
+input /echo 9 = Overkill

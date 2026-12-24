@@ -8,5 +8,5 @@ bind ^6 exec Abilities/MNK/FormlessStrikes.txt
 bind ^7 exec Abilities/MNK/Impetus.txt
 bind ^8 exec Macros/Nothing.txt
 bind ^9 exec Macros/Nothing.txt
-bind ^0 exec Macros/Nothing.txt
-bind ^- exec Macros/MNK/AbilitiesOMap.txt
+bind ^0 exec Macros/MNK/SP.txt
+bind ^- exec Macros/MNK/AbilitiesOMapMain.txt

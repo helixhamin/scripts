@@ -1,0 +1,4 @@
+input /echo THF SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open THFAbilities
+input /echo 8 = Perfect Dodge
+input /echo 9 = Larceny

@@ -8,3 +8,4 @@ input /echo 6 = Liement
 input /echo 7 = One for All
 input /echo 8 = Embolden
 input /echo 9 = Vivacious Pulse
+input /echo 0 = Open SP

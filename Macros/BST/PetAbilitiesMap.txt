@@ -7,3 +7,4 @@ input /echo 5 = Leave
 input /echo 6 = Snarl
 input /echo 7 = Spur
 input /echo 8 = Run Wild
+input /echo 9 = Open Ready

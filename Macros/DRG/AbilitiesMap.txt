@@ -1,5 +1,7 @@
 input /echo ` = Open Jumps
 input /echo 1 = Ancient Circle
+input /echo 2 = Spirit Bond
 input /echo 3 = Angon
 input /echo 4 = Call Wyvern
 input /echo 9 = Dragon Breaker
+input /echo 0 = Open SP

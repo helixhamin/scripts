@@ -1,0 +1,4 @@
+input /echo SMN SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open SMNAbilities
+input /echo 8 = Astral Flow
+input /echo 9 = Astral Conduit

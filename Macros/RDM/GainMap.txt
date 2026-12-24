@@ -1,4 +1,4 @@
-input /echo ` = Open Enhance
+input /echo ` = Open Buffs
 input /echo 1 = Gain-STR
 input /echo 2 = Gain-DEX
 input /echo 3 = Gain-VIT

@@ -1,0 +1,1 @@
+input /ma "Thunderstorm II" <stpt>

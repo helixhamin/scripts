@@ -1,4 +1,4 @@
-unbind !`
+bind !` exec Macros/BRD/SJRequiem.txt
 bind !1 exec Spells/Song/Debuffs/FoeRequiem.txt
 bind !2 exec Spells/Song/Debuffs/MagicFinale.txt
 bind !3 exec Spells/Song/Debuffs/BattlefieldElegy.txt

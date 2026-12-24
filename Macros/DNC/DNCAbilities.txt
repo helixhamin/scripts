@@ -8,5 +8,5 @@ bind ^6 exec Abilities/DNC/GrandPas.txt
 bind ^7 exec Macros/Nothing.txt
 bind ^8 exec Macros/Nothing.txt
 bind ^9 exec Macros/Nothing.txt
-bind ^0 exec Macros/Nothing.txt
+bind ^0 exec Macros/DNC/SP.txt
 bind ^- exec Macros/DNC/AbilitiesMap.txt

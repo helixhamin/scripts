@@ -1,0 +1,13 @@
+bind ^` exec Macros/DRK/DRKAbilities.txt
+bind ^1 exec Abilities/DRK/ConsumeMana.txt
+bind ^2 exec Macros/Nothing.txt
+bind ^3 exec Macros/Nothing.txt
+bind ^4 exec Macros/Nothing.txt
+bind ^5 exec Macros/Nothing.txt
+bind ^6 exec Macros/Nothing.txt
+bind ^7 exec Macros/Nothing.txt
+bind ^8 exec Abilities/DRK/BloodWeapon.txt
+bind ^9 exec Abilities/DRK/SoulEnslavement.txt
+bind ^0 exec Macros/Nothing.txt
+bind ^- exec Macros/DRK/SPMap.txt
+exec Macros/DRK/SPMap.txt

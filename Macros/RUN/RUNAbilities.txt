@@ -8,5 +8,5 @@ bind ^6 exec Abilities/RUN/Liement.txt
 bind ^7 exec Abilities/RUN/OneforAll.txt
 bind ^8 exec Abilities/RUN/Embolden.txt
 bind ^9 exec Abilities/RUN/VivaciousPulse.txt
-bind ^0 exec Macros/Nothing.txt
+bind ^0 exec Macros/RUN/SP.txt
 bind ^- exec Macros/RUN/RUNAbilitiesMap.txt

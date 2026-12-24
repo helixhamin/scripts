@@ -5,3 +5,4 @@ input /echo 4 = Devotion
 input /echo 5 = Martyr
 input /echo 6 = Divine Caress
 input /echo 7 = Sacrosanctity
+input /echo 0 = Open SP

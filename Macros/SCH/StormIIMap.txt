@@ -1,0 +1,9 @@
+input /echo ` = Open HelixII
+input /echo 1 = Sandstorm II
+input /echo 2 = Rainstorm II
+input /echo 3 = Windstorm II
+input /echo 4 = Firestorm II
+input /echo 5 = Hailstorm II
+input /echo 6 = Thunderstorm II
+input /echo 7 = Aurorastorm II
+input /echo 8 = Voidstorm II

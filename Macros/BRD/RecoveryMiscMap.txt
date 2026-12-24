@@ -6,3 +6,4 @@ input /echo 5 = Goddess's Hymnus
 input /echo 6 = Adventurer's Dirge
 input /echo 7 = Foe Sirvente
 input /echo 8 = Sentinel's Scherzo
+input /echo ` = Open RecoveryTiers

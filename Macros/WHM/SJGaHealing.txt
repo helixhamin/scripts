@@ -1,4 +1,4 @@
-unbind !`
+bind !` exec Macros/WHM/SJRevive.txt
 bind !1 exec Spells/HealingMagic/HPRecovery/Curaga.txt
 bind !2 exec Spells/HealingMagic/HPRecovery/CuragaII.txt
 bind !3 exec Spells/HealingMagic/HPRecovery/CuragaIII.txt

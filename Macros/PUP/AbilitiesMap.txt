@@ -8,3 +8,4 @@ input /echo 6 = Ventriloquy
 input /echo 7 = Tactical Switch
 input /echo 8 = Cooldown
 input /echo 9 = Heady Artifice
+input /echo 0 = Open SP

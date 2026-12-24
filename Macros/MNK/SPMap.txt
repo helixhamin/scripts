@@ -1,0 +1,4 @@
+input /echo MNK SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open MNKOAbilities
+input /echo 8 = Hundred Fists
+input /echo 9 = Inner Strength

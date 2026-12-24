@@ -1,3 +1,4 @@
+input /echo ` = Open ThrenodiesII
 input /echo 1 = Earth Threnody
 input /echo 2 = Water Threnody
 input /echo 3 = Wind Threnody

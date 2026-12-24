@@ -1,4 +1,4 @@
-input /echo ` = Open Enfeeble
+input /echo ` = Open Debuffs
 input /echo 1 = Paralyze
 input /echo 2 = Slow
 input /echo 3 = Silence

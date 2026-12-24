@@ -3,3 +3,4 @@ input /echo Ctrl+1 = Entrust
 input /echo Ctrl+2 = Open EntrustSupport
 input /echo Ctrl+3 = Open EntrustDebuffs
 input /echo Ctrl+4 = Open EntrustStats
+input /echo 0 = Open SP

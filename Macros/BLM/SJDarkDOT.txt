@@ -1,4 +1,4 @@
-bind !` exec Macros/BLM/SJDark.txt
+bind !` exec Macros/BLM/SJTravel.txt
 bind !1 exec Macros/Nothing.txt
 bind !2 exec Macros/Nothing.txt
 bind !3 exec Macros/Nothing.txt

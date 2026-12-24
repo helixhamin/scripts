@@ -1,0 +1,10 @@
+input /echo ` = Open GaHealing
+input /echo 1 = Raise
+input /echo 2 = Raise II
+input /echo 3 = Raise III
+input /echo 4 = Arise
+input /echo 5 = Reraise
+input /echo 6 = Reraise II
+input /echo 7 = Reraise III
+input /echo 8 = Reraise IV
+input /echo 9 = Full Cure

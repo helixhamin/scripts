@@ -1,0 +1,4 @@
+input /echo GEO SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open GEOAbilities
+input /echo 8 = Bolster
+input /echo 9 = Widened Compass

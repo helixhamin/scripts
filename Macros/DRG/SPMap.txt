@@ -1,0 +1,4 @@
+input /echo DRG SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open DRGAbilities
+input /echo 8 = Spirit Surge
+input /echo 9 = Fly High

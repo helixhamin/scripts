@@ -1,0 +1,4 @@
+input /echo DNC SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open DNCAbilities
+input /echo 8 = Trance
+input /echo 9 = Grand Pas

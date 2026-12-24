@@ -8,5 +8,5 @@ bind ^6 exec Abilities/WHM/DivineCaress.txt
 bind ^7 exec Abilities/WHM/Sacrosanctity.txt
 bind ^8 exec Macros/Nothing.txt
 bind ^9 exec Macros/Nothing.txt
-bind ^0 exec Macros/Nothing.txt
+bind ^0 exec Macros/WHM/SP.txt
 bind ^- exec Macros/WHM/AbilitiesMap.txt

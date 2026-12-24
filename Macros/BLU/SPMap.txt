@@ -1,0 +1,4 @@
+input /echo BLU SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open BLUAbilities
+input /echo 8 = Azure Lore
+input /echo 9 = Unbridled Wisdom

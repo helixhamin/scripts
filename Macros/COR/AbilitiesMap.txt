@@ -5,3 +5,5 @@ input /echo 3 = Snake Eye
 input /echo 4 = Fold
 input /echo 5 = Triple Shot
 input /echo 6 = Cutting Cards
+input /echo 7 = Crooked Cards
+input /echo 0 = Open SP

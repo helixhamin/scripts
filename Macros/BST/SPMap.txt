@@ -1,0 +1,4 @@
+input /echo BST SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open BSTAbilities
+input /echo 8 = Familiar
+input /echo 9 = Unleash

@@ -8,3 +8,4 @@ input /echo 6 = Tame
 input /echo 7 = Feral Howl
 input /echo 8 = Killer Instinct
 input /echo 9 = Unleash
+input /echo 0 = Open SP

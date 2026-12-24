@@ -8,5 +8,5 @@ bind ^6 exec Abilities/SCH/ModusVeritas.txt
 bind ^7 exec Abilities/SCH/Enlightenment.txt
 bind ^8 exec Abilities/SCH/Libra.txt
 bind ^9 exec Macros/Nothing.txt
-bind ^0 exec Macros/Nothing.txt
-bind ^- exec Macros/SCH/AbilitiesMap.txt
+bind ^0 exec Macros/SCH/SP.txt
+bind ^- exec Macros/SCH/AbilitiesMapMain.txt

@@ -1,4 +1,4 @@
-unbind ^`
+bind ^` exec Macros/BRD/RecoveryTiers.txt
 bind ^1 exec Spells/Song/RecoveryMisc/ArmysPaeon.txt
 bind ^2 exec Spells/Song/RecoveryMisc/MagesBallad.txt
 bind ^3 exec Macros/Nothing.txt

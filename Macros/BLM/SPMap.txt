@@ -1,0 +1,4 @@
+input /echo BLM SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open BLMAbilities
+input /echo 8 = Manafont
+input /echo 9 = Subtle Sorcery

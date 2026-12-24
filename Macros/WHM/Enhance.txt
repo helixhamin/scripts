@@ -1,4 +1,4 @@
-unbind ^`
+bind ^` exec Macros/WHM/PartyDefense.txt
 bind ^1 exec Spells/EnhancingMagic/Defense/Protectra.txt
 bind ^2 exec Spells/EnhancingMagic/Defense/Shellra.txt
 bind ^3 exec Macros/WHM/Targets/Aquaveil.txt
@@ -6,7 +6,7 @@ bind ^4 exec Macros/WHM/Targets/Blink.txt
 bind ^5 exec Spells/EnhancingMagic/WeaponEnchantment/Auspice.txt
 bind ^6 exec Macros/WHM/Targets/Stoneskin.txt
 bind ^7 exec Macros/WHM/Targets/Haste.txt
-bind ^8 exec Macros/Nothing.txt
-bind ^9 exec Macros/Nothing.txt
-bind ^0 exec Macros/Nothing.txt
+bind ^8 exec Spells/EnhancingMagic/Stealth/Deodorize.txt
+bind ^9 exec Spells/EnhancingMagic/Stealth/Sneak.txt
+bind ^0 exec Spells/EnhancingMagic/Stealth/Invisible.txt
 bind ^- exec Macros/WHM/EnhanceMap.txt

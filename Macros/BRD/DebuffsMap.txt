@@ -8,3 +8,4 @@ input /echo 7 = Foe Lullaby
 input /echo 8 = Foe Lullaby II
 input /echo 9 = Horde Lullaby
 input /echo 0 = Horde Lullaby II
+input /echo ` = Open Requiem

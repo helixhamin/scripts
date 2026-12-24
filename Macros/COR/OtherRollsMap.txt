@@ -1,3 +1,4 @@
+input /echo ` = Open ExtraRolls
 input /echo 1 = Bolter's Roll
 input /echo 2 = Caster's Roll
 input /echo 3 = Courser's Roll

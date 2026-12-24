@@ -8,5 +8,5 @@ bind ^6 exec Abilities/BLU/UnbridledLearning.txt
 bind ^7 exec Abilities/BLU/UnbridledWisdom.txt
 bind ^8 exec Abilities/BLU/AzureLore.txt
 bind ^9 exec Macros/Nothing.txt
-bind ^0 exec Macros/Nothing.txt
+bind ^0 exec Macros/BLU/SP.txt
 bind ^- exec Macros/BLU/AbilitiesMap.txt

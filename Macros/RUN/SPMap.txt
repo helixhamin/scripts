@@ -1,0 +1,4 @@
+input /echo RUN SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open RUNAbilities
+input /echo 8 = Elemental Sforzo
+input /echo 9 = Odyllic Subterfuge

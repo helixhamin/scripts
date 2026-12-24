@@ -1,0 +1,4 @@
+input /echo WAR SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open WARAbilities
+input /echo 8 = Mighty Strikes
+input /echo 9 = Brazen Rush

@@ -1,4 +1,4 @@
-unbind ^`
+bind ^` exec Macros/WAR/SP.txt
 bind ^1 exec Abilities/WAR/Provoke.txt
 bind ^2 exec Abilities/WAR/Berserk.txt
 bind ^3 exec Abilities/WAR/Defender.txt
@@ -9,4 +9,4 @@ bind ^7 exec Abilities/WAR/WarriorsCharge.txt
 bind ^8 exec Abilities/WAR/Tomahawk.txt
 bind ^9 exec Abilities/WAR/Restraint.txt
 bind ^0 exec Abilities/WAR/BloodRage.txt
-bind ^- exec Macros/WAR/AbilitiesMap.txt
+bind ^- exec Macros/WAR/AbilitiesMapMain.txt

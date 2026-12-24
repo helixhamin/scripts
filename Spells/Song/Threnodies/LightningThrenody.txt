@@ -1,2 +1,2 @@
 input /echo EW:Lightning
-input /ma "Lightning Threnody" <t>
+input /ma "Ltng. Threnody" <t>

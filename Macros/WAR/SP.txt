@@ -1,0 +1,13 @@
+bind ^` exec Macros/WAR/WARAbilities.txt
+bind ^1 exec Macros/Nothing.txt
+bind ^2 exec Macros/Nothing.txt
+bind ^3 exec Macros/Nothing.txt
+bind ^4 exec Macros/Nothing.txt
+bind ^5 exec Macros/Nothing.txt
+bind ^6 exec Macros/Nothing.txt
+bind ^7 exec Macros/Nothing.txt
+bind ^8 exec Abilities/WAR/MightyStrikes.txt
+bind ^9 exec Abilities/WAR/BrazenRush.txt
+bind ^0 exec Macros/Nothing.txt
+bind ^- exec Macros/WAR/SPMap.txt
+exec Macros/WAR/SPMap.txt

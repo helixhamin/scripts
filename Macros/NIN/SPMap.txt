@@ -1,0 +1,4 @@
+input /echo NIN SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open NINAbilities
+input /echo 8 = Mijin Gakure
+input /echo 9 = Mikage

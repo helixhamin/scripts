@@ -1,0 +1,9 @@
+input /echo ` = Open Debuffs
+input /echo 1 = Foe Requiem
+input /echo 2 = Foe Requiem II
+input /echo 3 = Foe Requiem III
+input /echo 4 = Foe Requiem IV
+input /echo 5 = Foe Requiem V
+input /echo 6 = Foe Requiem VI
+input /echo 7 = Foe Requiem VII
+input /echo 8 = Carnage Elegy

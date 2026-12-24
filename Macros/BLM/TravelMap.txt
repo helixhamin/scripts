@@ -1,0 +1,6 @@
+input /echo ` = Open Dark
+input /echo 1 = Warp
+input /echo 2 = Warp II
+input /echo 3 = Escape
+input /echo 4 = Retrace
+input /echo 5 = Tractor

@@ -1,0 +1,4 @@
+input /echo COR SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open CORAbilities
+input /echo 8 = Wild Card
+input /echo 9 = Cutting Cards

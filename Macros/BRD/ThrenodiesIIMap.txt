@@ -1,0 +1,9 @@
+input /echo ` = Open Threnodies
+input /echo 1 = Earth Threnody II
+input /echo 2 = Water Threnody II
+input /echo 3 = Wind Threnody II
+input /echo 4 = Fire Threnody II
+input /echo 5 = Ice Threnody II
+input /echo 6 = Lightning Threnody II
+input /echo 7 = Light Threnody II
+input /echo 8 = Dark Threnody II

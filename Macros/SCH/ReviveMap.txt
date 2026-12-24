@@ -1,0 +1,8 @@
+input /echo ` = Open Defense
+input /echo 1 = Raise
+input /echo 2 = Raise II
+input /echo 3 = Raise III
+input /echo 5 = Reraise
+input /echo 6 = Reraise II
+input /echo 7 = Reraise III
+input /echo 8 = Deodorize

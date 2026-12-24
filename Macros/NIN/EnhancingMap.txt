@@ -1,3 +1,4 @@
+input /echo ` = Open Shadows
 input /echo 1 = Utsusemi: Ichi = Shadows x 3
 input /echo 2 = Utsusemi: Ni = Shadows x 4
 input /echo 3 = Migawari: Ichi = Immune to severe attack

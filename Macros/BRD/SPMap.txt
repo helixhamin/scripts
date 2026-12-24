@@ -1,0 +1,4 @@
+input /echo BRD SP abilities - choose 8 or 9. Backtick returns.
+input /echo ` = Open BRDAbilities
+input /echo 8 = Soul Voice
+input /echo 9 = Clarion Call

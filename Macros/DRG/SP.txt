@@ -1,0 +1,13 @@
+bind ^` exec Macros/DRG/DRGAbilities.txt
+bind ^1 exec Macros/Nothing.txt
+bind ^2 exec Macros/Nothing.txt
+bind ^3 exec Macros/Nothing.txt
+bind ^4 exec Macros/Nothing.txt
+bind ^5 exec Macros/Nothing.txt
+bind ^6 exec Macros/Nothing.txt
+bind ^7 exec Macros/Nothing.txt
+bind ^8 exec Abilities/DRG/SpiritSurge.txt
+bind ^9 exec Abilities/DRG/Jump/FlyHigh.txt
+bind ^0 exec Macros/Nothing.txt
+bind ^- exec Macros/DRG/SPMap.txt
+exec Macros/DRG/SPMap.txt

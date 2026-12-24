@@ -1,3 +1,4 @@
+input /echo ` = Open SP
 input /echo 1 = Arcane Circle
 input /echo 2 = Weapon Bash
 input /echo 3 = Last Resort

@@ -1,3 +1,4 @@
+input /echo ` = Open Travel
 input /echo 1 = Boost-STR
 input /echo 2 = Boost-DEX
 input /echo 3 = Boost-VIT

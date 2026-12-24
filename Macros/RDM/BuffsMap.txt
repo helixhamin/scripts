@@ -1,0 +1,5 @@
+input /echo ` = Open Defense
+input /echo 1 = Haste II
+input /echo 2 = Flurry II
+input /echo 3 = Phalanx II
+input /echo 4 = Temper II

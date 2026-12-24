@@ -8,5 +8,5 @@ bind ^6 exec Abilities/SAM/Sengikori.txt
 bind ^7 exec Abilities/SAM/Hagakure.txt
 bind ^8 exec Macros/Nothing.txt
 bind ^9 exec Macros/Nothing.txt
-bind ^0 exec Macros/Nothing.txt
-bind ^- exec Macros/SAM/OAbilitiesMap.txt
+bind ^0 exec Macros/SAM/SP.txt
+bind ^- exec Macros/SAM/OAbilitiesMapMain.txt

@@ -1,3 +1,4 @@
+input /echo ` = Open Revive
 input /echo 1 = Curaga
 input /echo 2 = Curaga II
 input /echo 3 = Curaga III

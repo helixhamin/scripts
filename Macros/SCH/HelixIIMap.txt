@@ -1,0 +1,11 @@
+input /echo ` = Open Storm
+input /echo 1 = Geohelix II
+input /echo 2 = Hydrohelix II
+input /echo 3 = Anemohelix II
+input /echo 4 = Pyrohelix II
+input /echo 5 = Cryohelix II
+input /echo 6 = Ionohelix II
+input /echo 7 = Luminohelix II
+input /echo 8 = Noctohelix II
+input /echo 9 = Embrava
+input /echo 0 = Kaustra

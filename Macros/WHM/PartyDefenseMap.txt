@@ -1,0 +1,9 @@
+input /echo ` = Open Defense
+input /echo 1 = Protectra II
+input /echo 2 = Protectra III
+input /echo 3 = Protectra IV
+input /echo 4 = Protectra V
+input /echo 6 = Shellra II
+input /echo 7 = Shellra III
+input /echo 8 = Shellra IV
+input /echo 9 = Shellra V
