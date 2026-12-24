@@ -1,6 +1,6 @@
 ctrl:
 1-/console exec Macros/BLM/BLMAbilities.txt
-2-
+2-/console wsmacros
 3-/console exec Macros/BLM/Stone.txt
 4-/console exec Macros/BLM/Water.txt
 5-/console exec Macros/BLM/Aero.txt

@@ -1,6 +1,6 @@
 ctrl:
 1-/console exec Macros/DRK/DRKAbilities.txt
-2-
+2-/console wsmacros
 3-/console exec Macros/DRK/Elemental.txt
 4-/console exec Macros/DRK/ElementalII.txt
 5-/console exec Macros/DRK/ElementalIII.txt

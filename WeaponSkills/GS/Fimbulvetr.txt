@@ -1,0 +1,2 @@
+input /echo Skillchain - Detonation, Compression, Distortion
+input /ws "Fimbulvetr" <t>

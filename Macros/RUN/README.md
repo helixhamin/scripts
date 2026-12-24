@@ -1,8 +1,7 @@
 # Rune Fencer · Book 22
 
 Enter MacroMap.txt on the main job's Ctrl row. When using /RUN, enter
-SJMacroMap.txt on the current main job's Alt row. Keep slot 2 free for
-future subjob integration.
+SJMacroMap.txt on the current main job's Alt row. Use Ctrl+2 for WSMacros and leave Alt+2 free.
 
 Use the same modifier with a number to act or minus to list the current
 page. Unused keys reset to Nothing.txt to clear the previous page.
@@ -10,6 +9,7 @@ page. Unused keys reset to Nothing.txt to clear the previous page.
 | Slot | Page |
 | --- | --- |
 | 1 | Defensive abilities, Embolden and Vivacious Pulse |
+| 2 | WSMacros (main only) |
 | 3 | Runes in earth, water, wind, fire, ice, lightning, light, dark order |
 | 4 | Enhancing magic |
 | 5 | Swipe, Lunge, Gambit, Rayke, Crusade, Foil and Flash |

@@ -1,6 +1,6 @@
 ctrl:
 1-/console exec Macros/RUN/RUNAbilities.txt
-2-
+2-/console wsmacros
 3-/console exec Macros/RUN/Runes.txt
 4-/console exec Macros/RUN/Enhance.txt
 5-/console exec Macros/RUN/Effusions.txt

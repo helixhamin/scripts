@@ -1,0 +1,2 @@
+input /echo Skillchain - Distortion
+input /ws "Dragon Blow" <t>

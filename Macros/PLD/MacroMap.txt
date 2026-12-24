@@ -1,6 +1,6 @@
 ctrl:
 1-/console exec Macros/PLD/PLDAbilities.txt
-2-
+2-/console wsmacros
 3-/console exec Macros/PLD/HealingSpell.txt
 4-/console exec Macros/PLD/DefensiveSpell.txt
 5-/console exec Macros/PLD/OffensiveSpell.txt

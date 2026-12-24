@@ -1,6 +1,6 @@
 ctrl:
 1-/console exec Macros/BST/BSTAbilities.txt
-2-
+2-/console wsmacros
 3-/console exec Macros/BST/BSTPetAbilities.txt
 4-
 5-

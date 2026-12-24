@@ -1,0 +1,2 @@
+input /echo Skillchain - Light
+input /ws "Knights of Rotund" <t>

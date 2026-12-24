@@ -1,0 +1,2 @@
+input /echo Skillchain - Induration, Reverberation, Fusion
+input /ws "Origin" <t>

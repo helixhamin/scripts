@@ -1,6 +1,6 @@
 ctrl:
 1-/console exec Macros/NIN/NINAbilities.txt
-2-
+2-/console wsmacros
 3-
 4-/console exec Macros/NIN/Enhancing.txt
 5-/console exec Macros/NIN/Enfeebling.txt

@@ -1,6 +1,6 @@
 ctrl:
 1-/console exec Macros/BLU/BLUAbilities.txt
-2-
+2-/console wsmacros
 3-/console blumacros physical
 4-/console blumacros magic
 5-/console blumacros support

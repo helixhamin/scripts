@@ -6,7 +6,7 @@ These instructions compare the new scripts with commit `7b9f490`. There are **te
 
 1. Install the updated scripts first. In the main job's book, update the **Ctrl** row. Update **Alt** wherever you use that job as a subjob, including copies in other books. Only edit rows you actually use.
 2. In the tables below, each command goes in a separate FFXI macro. Copy the whole command, including `/console`. The number is the client slot. **Clear** means remove the old script command if present. Keep any personal commands.
-3. Slot **2** is reserved on both rows. The old `SUB.txt` was an unconfigured placeholder. If you entered it, clear it on Ctrl+2, or Ctrl+3 on MNK, RNG, SAM and THF. The new slot 3 commands below replace it on those four jobs. A working custom SUB setup can remain in reserved slot 2.
+3. Install WSMacros and enter `/console wsmacros` on **Ctrl+2** in every main job book. Alt+2 stays reserved. If you use a custom SUB macro on Ctrl+2, place the WSMacros command in another free client slot instead.
 4. Leave old directory-only and “insert weapon” placeholders empty. Existing personal weapon selections can stay where they do not conflict. For RDM slot 5, use just the EnSpikes command, without the old parenthetical comment. Backtick now toggles the two tiers.
 5. Reopen the changed page in game to load the new bindings. Press the same modifier with **minus** to display its current keys. Use `//listbinds` to inspect active Windower bindings.
 
@@ -18,7 +18,7 @@ These instructions compare the new scripts with commit `7b9f490`. There are **te
 
 | Slot | Main job (Ctrl) | Subjob (Alt) |
 |---|---|---|
-| 2 | **Clear** | **Clear** |
+| 2 | `/console wsmacros` | **Clear** |
 | 3 | `/console exec Macros/MNK/MNKDAbilities.txt` | `/console exec Macros/MNK/SJMNKDAbilities.txt` |
 
 #### WHM · Book 3
@@ -33,7 +33,7 @@ These instructions compare the new scripts with commit `7b9f490`. There are **te
 
 | Slot | Main job (Ctrl) | Subjob (Alt) |
 |---|---|---|
-| 2 | **Clear** | **Clear** |
+| 2 | `/console wsmacros` | **Clear** |
 | 3 | `/console exec Macros/THF/THFAbilities2.txt` | `/console exec Macros/THF/SJTHFAbilities2.txt` |
 
 #### PLD · Book 7
@@ -55,14 +55,14 @@ These instructions compare the new scripts with commit `7b9f490`. There are **te
 
 | Slot | Main job (Ctrl) | Subjob (Alt) |
 |---|---|---|
-| 2 | **Clear** | **Clear** |
+| 2 | `/console wsmacros` | **Clear** |
 | 3 | `/console exec Macros/RNG/Shot.txt` | `/console exec Macros/RNG/SJShot.txt` |
 
 #### SAM · Book 12
 
 | Slot | Main job (Ctrl) | Subjob (Alt) |
 |---|---|---|
-| 2 | **Clear** | **Clear** |
+| 2 | `/console wsmacros` | **Clear** |
 | 3 | `/console exec Macros/SAM/SAMDAbilities.txt` | `/console exec Macros/SAM/SJSAMDAbilities.txt` |
 
 #### NIN · Book 13
@@ -97,7 +97,7 @@ Use Ctrl+= or Alt+= between pages as usual. Minus shows the loaded keys. On the 
 
 ### No other page moves
 
-WAR, BLM (including Multi), RDM, BST, BRD, DRG, COR, PUP, DNC, SCH and GEO keep their existing functional page commands. BLU is unchanged, including its legacy placeholders. The updated `MacroMap.txt` and `SJMacroMap.txt` files are the complete templates for each job.
+WAR, BLM (including Multi), RDM, BST, BRD, DRG, COR, PUP, DNC, SCH and GEO keep their existing functional page commands. BLU uses BLUMacros on slots 3 through 0. The updated `MacroMap.txt` and `SJMacroMap.txt` files are the complete templates for each job.
 
 ## Keys after opening a page
 
@@ -121,38 +121,42 @@ These are Windower bindings. Do **not** type them into the client as additional 
 
 Eight SP abilities formerly copied to Alt are now main-only. BLM Subtle Sorcery, BRD Clarion Call, BST Unleash, COR Cutting Cards, DNC Grand Pas, DRG Fly High, DRK Soul Enslavement and PUP Heady Artifice retain their original main positions. No retail subjob level ceiling was applied. Job-specific actions and pet moves still depend on server rules.
 
+## Weapon skills
+
+Copy the wsmacros folder into Windower/addons and install its matching WeaponSkills scripts. Load with `//lua load wsmacros`. Clear the Ctrl row with Ctrl+=, then press Ctrl+2. Use Ctrl+1 through Ctrl+0 for the displayed skills, Ctrl+backtick to cycle melee and ranged pages, Ctrl+minus for help and Ctrl+= to clear. Reopen after equipment changes. The same skill keeps its page and key even when other skills are unavailable. Existing dedicated weapon pages still work.
+
 ## Book index
 
-Main page filenames without `.txt`, or addon commands for SMN slots 4–7. A dash is an open slot. Use the job's SJMacroMap for actual Alt commands and omissions.
+Main page filenames without `.txt`, or addon commands for WSMacros, SMN and BLU. A dash is an open slot. Use the job's SJMacroMap for actual Alt commands and omissions.
 
 | Book | Job | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | WAR | WARAbilities | — | — | — | — | — | — | — | — | — |
-| 2 | MNK | MNKOAbilities | — | MNKDAbilities | — | — | — | — | — | — | — |
-| 3 | WHM | WHMAbilities | — | Healing | Enhance | Na | BarElemental | GaHealing | EnfeebleDOT | Boost | Divine |
-| 4 | BLM | BLMAbilities | — | Stone | Water | Aero | Fire | Blizzard | Thunder | Dark | Enfeeble |
-| 5 | RDM | RDMAbilities | — | Healing | Enhance | EnSpikes | StoneWater | AeroFire | BlizzardThunder | DOT | Enfeeble |
-| 6 | THF | THFAbilities | — | THFAbilities2 | — | — | — | — | — | — | Dagger |
-| 7 | PLD | PLDAbilities | — | HealingSpell | DefensiveSpell | OffensiveSpell | — | — | — | — | — |
-| 8 | DRK | DRKAbilities | — | Elemental | ElementalII | ElementalIII | DOT | — | Absorb | DrainEnSpikes | Enfeeble |
-| 9 | BST | BSTAbilities | — | BSTPetAbilities | — | — | — | — | — | — | — |
-| 10 | BRD | BRDAbilities | — | Carols | Debuffs | Threnodies | Etudes | RecoveryMisc | Stats | Resistance | Sword |
-| 11 | RNG | RNGAbilities | — | Shot | — | — | — | — | — | — | — |
-| 12 | SAM | SAMOAbilities | — | SAMDAbilities | — | — | — | — | — | — | — |
-| 13 | NIN | NINAbilities | — | — | Enhancing | Enfeebling | ElementalIchi | — | — | — | Katana |
-| 14 | DRG | DRGAbilities | — | Jumps | Wyvern | — | — | — | — | — | — |
-| 15 | SMN | SMNAbilities | — | Elemental | avatars | rage | ward | pet | — | — | — |
-| 16 | BLU | BLUAbilities | — | — | — | — | — | — | — | — | — |
-| 17 | COR | CORAbilities | — | Quickdraw | MageRolls | MeleeRolls | OtherRolls | — | — | Marksmanship | Dagger |
-| 18 | PUP | PUPAbilities | — | PetCommands | PetManeuvers | — | — | — | — | — | — |
-| 19 | DNC | DNCAbilities | — | Sambas | Waltzes | Steps | Jigs | Flourishes | — | — | — |
-| 20 | SCH | SCHAbilities | — | Healing | Enhance | Na | StoneWater | AeroFire | BlizzardThunder | Storm | SpikeFeeble |
-| 21 | GEO | GEOAbilities | — | IndiSupport | IndiDebuffs | IndiStats | StoneWater | AeroFire | BlizzardThunder | Dark | Luopan |
-| 22 | RUN | RUNAbilities | — | Runes | Enhance | Effusions | BarElemental | BarStatus | Recovery | Defense | Spikes |
+| 1 | WAR | WARAbilities | wsmacros | — | — | — | — | — | — | — | — |
+| 2 | MNK | MNKOAbilities | wsmacros | MNKDAbilities | — | — | — | — | — | — | — |
+| 3 | WHM | WHMAbilities | wsmacros | Healing | Enhance | Na | BarElemental | GaHealing | EnfeebleDOT | Boost | Divine |
+| 4 | BLM | BLMAbilities | wsmacros | Stone | Water | Aero | Fire | Blizzard | Thunder | Dark | Enfeeble |
+| 5 | RDM | RDMAbilities | wsmacros | Healing | Enhance | EnSpikes | StoneWater | AeroFire | BlizzardThunder | DOT | Enfeeble |
+| 6 | THF | THFAbilities | wsmacros | THFAbilities2 | — | — | — | — | — | — | Dagger |
+| 7 | PLD | PLDAbilities | wsmacros | HealingSpell | DefensiveSpell | OffensiveSpell | — | — | — | — | — |
+| 8 | DRK | DRKAbilities | wsmacros | Elemental | ElementalII | ElementalIII | DOT | — | Absorb | DrainEnSpikes | Enfeeble |
+| 9 | BST | BSTAbilities | wsmacros | BSTPetAbilities | — | — | — | — | — | — | — |
+| 10 | BRD | BRDAbilities | wsmacros | Carols | Debuffs | Threnodies | Etudes | RecoveryMisc | Stats | Resistance | Sword |
+| 11 | RNG | RNGAbilities | wsmacros | Shot | — | — | — | — | — | — | — |
+| 12 | SAM | SAMOAbilities | wsmacros | SAMDAbilities | — | — | — | — | — | — | — |
+| 13 | NIN | NINAbilities | wsmacros | — | Enhancing | Enfeebling | ElementalIchi | — | — | — | Katana |
+| 14 | DRG | DRGAbilities | wsmacros | Jumps | Wyvern | — | — | — | — | — | — |
+| 15 | SMN | SMNAbilities | wsmacros | Elemental | avatars | rage | ward | pet | — | — | — |
+| 16 | BLU | BLUAbilities | wsmacros | physical | magic | support | enfeeble | ul | chain | combo | burst |
+| 17 | COR | CORAbilities | wsmacros | Quickdraw | MageRolls | MeleeRolls | OtherRolls | — | — | Marksmanship | Dagger |
+| 18 | PUP | PUPAbilities | wsmacros | PetCommands | PetManeuvers | — | — | — | — | — | — |
+| 19 | DNC | DNCAbilities | wsmacros | Sambas | Waltzes | Steps | Jigs | Flourishes | — | — | — |
+| 20 | SCH | SCHAbilities | wsmacros | Healing | Enhance | Na | StoneWater | AeroFire | BlizzardThunder | Storm | SpikeFeeble |
+| 21 | GEO | GEOAbilities | wsmacros | IndiSupport | IndiDebuffs | IndiStats | StoneWater | AeroFire | BlizzardThunder | Dark | Luopan |
+| 22 | RUN | RUNAbilities | wsmacros | Runes | Enhance | Effusions | BarElemental | BarStatus | Recovery | Defense | Spikes |
 
 ## Additional pages and SP abilities
 
-These additions use existing client commands. Keep slot 2 reserved. Clear the active row with Ctrl+= or Alt+= before opening another client macro. After loading a page, keep the same modifier for all keys. Minus shows the current list. The spell pages also have Alt versions. They follow the same full-level layout and do not check server eligibility.
+These additions use existing client commands. Keep Alt+2 reserved. Clear the active row with Ctrl+= or Alt+= before opening another client macro. After loading a page, keep the same modifier for all keys. Minus shows the current list. The spell pages also have Alt versions. They follow the same full-level layout and do not check server eligibility.
 
 ### SP access
 

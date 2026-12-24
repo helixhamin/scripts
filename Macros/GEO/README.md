@@ -2,7 +2,7 @@
 
 Enter the commands in MacroMap.txt on the main job's Ctrl row. When using
 /GEO, enter SJMacroMap.txt on the current main job's Alt row. Leave empty
-slots blank. Slot 2 stays free for future subjob integration.
+slots blank. Use Ctrl+2 for WSMacros and leave Alt+2 free.
 
 After opening a page, use the same modifier with a number to act or minus
 to list keys. Backtick changes pages where indicated. Unused keys reset
@@ -11,6 +11,7 @@ to Nothing.txt so they cannot cast spells from the previous page.
 | Slot | Page | Backtick |
 | --- | --- | --- |
 | 1 | Abilities | Entrust menu (main only) |
+| 2 | WSMacros (main only) | Cycle available weapon pages |
 | 3 | Indi support | Geo support (main only) |
 | 4 | Indi debuffs | Geo debuffs (main only) |
 | 5 | Indi stats, Regen, Poison and Gravity | Matching Geo spells (main only) |

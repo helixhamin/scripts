@@ -1,6 +1,6 @@
 ctrl:
 1-/console exec Macros/SMN/SMNAbilities.txt
-2-
+2-/console wsmacros
 3-/console exec Macros/SMN/Elemental.txt
 4-/console smnmacros avatars
 5-/console smnmacros rage
